@@ -1,6 +1,11 @@
 import React from "react";
 import Image from "next/image";
 
+export const metadata = {
+  title: "Lord Shiva",
+  description: "Coded Lord Shiva idol using HTML and tailwind CSS in Next js",
+};
+
 const ShivaPage = () => {
   return (
     <div className="w-screen h-screen bg-[#181816] relative">
