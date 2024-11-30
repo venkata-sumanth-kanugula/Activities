@@ -8,7 +8,7 @@ export const metadata = {
 
 const ShivaPage = () => {
   return (
-    <div className="w-screen h-screen bg-[#181816] relative">
+    <div className="relative">
       <div className="absolute top-20 -left-40 -rotate-[45deg] bg-[#6b6b6b] border-white border-2 pl-[10.5rem] pr-[5rem] py-1.5">
         <h5 className="text-2xl font-extrabold text-black pl-5">LORD SHIVA</h5>
         <p className="text-md font-bold text-slate-200">By: SUMANTH VENKATA</p>
