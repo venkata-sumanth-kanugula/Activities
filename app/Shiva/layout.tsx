@@ -1,6 +1,5 @@
 import { Metadata, Viewport } from "next";
-import React from "react";
-import { geistMono, geistSans } from "../layout";
+import React, { ReactNode } from "react";
 
 export const metadata: Metadata = {
   title: "Lord Shiva",
@@ -11,12 +10,10 @@ export const viewport: Viewport = {
   width: 980,
 };
 
-const Layout = ({ children }: any) => {
+const Layout = ({ children }: { children: ReactNode }) => {
   return (
     <html lang="en">
-      <body
-        className={`min-w-screen min-h-screen bg-[#181816] ${geistSans.variable} ${geistMono.variable} antialiased `}
-      >
+      <body className={`min-w-screen min-h-screen bg-[#181816]`}>
         {children}
       </body>
     </html>
