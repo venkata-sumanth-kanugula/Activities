@@ -1,4 +1,5 @@
 import ChallengeRender from "@/components/challengeRender";
+import Day1Page from "@/components/day1/day1";
 
 const ChallengePage = async ({ params }: any) => {
   const challengeName = (await params).challenge;
@@ -14,7 +15,8 @@ const ChallengePage = async ({ params }: any) => {
   return (
     <div>
       <div>
-        <ChallengeRender param={challengeName} />
+        {/* <ChallengeRender param={challengeName} /> */}
+        <Day1Page />
       </div>
     </div>
   );
