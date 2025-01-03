@@ -1,7 +1,11 @@
 import ChallengeRender from "@/components/challengeRender";
 import Day1Page from "@/components/day1/day1";
 
-const ChallengePage = async ({ params }: any) => {
+const ChallengePage = async ({
+  params,
+}: {
+  params: Promise<{ challenge: string }>;
+}) => {
   const challengeName = (await params).challenge;
 
   // if (ChallengesParams.includes(challengeName)) {
