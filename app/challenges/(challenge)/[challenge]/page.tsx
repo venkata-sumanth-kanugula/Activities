@@ -15,7 +15,7 @@ const ChallengePage = async ({ params }: any) => {
   return (
     <div>
       <div>
-        {/* <ChallengeRender param={challengeName} /> */}
+        <ChallengeRender param={challengeName} />
         {/* <Day1Page /> */}
         {JSON.stringify(challengeName, null, 2)}
       </div>
