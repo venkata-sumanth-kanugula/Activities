@@ -28,9 +28,11 @@ const CopyCode: FC<{ data: string }> = ({ data }) => {
       <button
         className="font-medium text-md text-gray-800 flex items-center gap-1"
         onClick={async () => {
-          await navigator.clipboard.writeText(data).then(() => {
-            setIsCopied(true);
-          });
+          if (typeof window !== undefined) {
+            await window.navigator.clipboard.writeText(data).then(() => {
+              setIsCopied(true);
+            });
+          }
         }}
       >
         <span>
