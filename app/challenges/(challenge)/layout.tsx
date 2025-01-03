@@ -1,4 +1,3 @@
-"use server";
 import TopicViewer from "@/components/topicViewer";
 import { Topics } from "@/utils/challenges";
 import { Metadata } from "next";

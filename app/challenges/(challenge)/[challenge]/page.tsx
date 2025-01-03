@@ -1,4 +1,3 @@
-"use server";
 import ChallengeRender from "@/components/challengeRender";
 import Day1Page from "@/components/day1/day1";
 
