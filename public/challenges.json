@@ -1,0 +1,929 @@
+[
+  {
+    "day": 1,
+    "challenge": "Set up a Next.js project using the App Router and understand the folder structure.",
+    "param": "day1",
+    "date": "",
+    "isDone": true,
+    "summary": [
+      {
+        "title": "Setting Up a Next.js Project with the App Router",
+        "subtitles": [
+          "Installing Next.js and creating a new project.",
+          "Configuring the App Router for improved routing capabilities.",
+          "Understanding the folder structure of the Next.js project, including /app."
+        ]
+      },
+      {
+        "title": "Next.js Folder Structure",
+        "subtitles": [
+          "The /app directory for handling routing and layouts.",
+          "The app router having layouts, error, loading per each folder",
+          "The /public - all types of assests management",
+          "How the combination of these two directories benefits dynamic and static routing."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Day 1 wrap up",
+        "subtitles": [
+          "The App Router enhances flexibility and scalability of routing in Next.js.",
+          "Next.js allows developers to manage both static and dynamic routes effectively.",
+          "The folder structure provides an intuitive and organized way to build modern web applications."
+        ]
+      }
+    ]
+  },
+  {
+    "day": 2,
+    "challenge": "Learn how to define layouts in the App Router for nested routing.",
+    "param": "day2",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 3,
+    "challenge": "Create dynamic routes using [param] with the App Router.",
+    "param": "day3",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 4,
+    "challenge": "Implement loading and error UI using loading.js and error.js.",
+    "param": "day4",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 5,
+    "challenge": "Understand server and client components. Refactor a page with both.",
+    "param": "day5",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 6,
+    "challenge": "Build a page with nested dynamic layouts.",
+    "param": "day6",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 7,
+    "challenge": "Use the useSearchParams hook for query parameters in App Router.",
+    "param": "day7",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 8,
+    "challenge": "Optimize layouts with shared states across nested pages.",
+    "param": "day8",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 9,
+    "challenge": "Implement middleware for conditional route protection in the App Router.",
+    "param": "day9",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 10,
+    "challenge": "Explore API routes in the App Router (route.js files).",
+    "param": "day10",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 11,
+    "challenge": "Learn Server Actions for direct server-side data mutations.",
+    "param": "day11",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 12,
+    "challenge": "Create a form with Server Actions for database interactions.",
+    "param": "day12",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 13,
+    "challenge": "Implement SSR and SSG within the App Router.",
+    "param": "day13",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 14,
+    "challenge": "Fetch data using the fetch function inside server components.",
+    "param": "day14",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 15,
+    "challenge": "Use React Query or SWR for data fetching in client components.",
+    "param": "day15",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 16,
+    "challenge": "Learn advanced caching strategies with ISR (Incremental Static Regeneration).",
+    "param": "day16",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 17,
+    "challenge": "Create a real-time app using WebSockets in server components.",
+    "param": "day17",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 18,
+    "challenge": "Fetch data conditionally based on dynamic routes in server components.",
+    "param": "day18",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 19,
+    "challenge": "Use the revalidate tag in the App Router for dynamic content updates.",
+    "param": "day19",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 20,
+    "challenge": "Debug data fetching with the App Router using logging tools.",
+    "param": "day20",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 21,
+    "challenge": "Explore global state management with Context API in App Router.",
+    "param": "day21",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 22,
+    "challenge": "Use Zustand for lightweight state management.",
+    "param": "day22",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 23,
+    "challenge": "Implement Redux with server components in the App Router.",
+    "param": "day23",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 24,
+    "challenge": "Share state between client and server components.",
+    "param": "day24",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 25,
+    "challenge": "Persist global state across route changes in App Router.",
+    "param": "day25",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 26,
+    "challenge": "Handle race conditions in state updates using concurrency.",
+    "param": "day26",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 27,
+    "challenge": "Integrate Apollo Client for managing state in GraphQL apps.",
+    "param": "day27",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 28,
+    "challenge": "Use the useReducer hook for complex local state in components.",
+    "param": "day28",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 29,
+    "challenge": "Combine Server Actions with client-side state updates.",
+    "param": "day29",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 30,
+    "challenge": "Implement optimistic updates in state management.",
+    "param": "day30",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 31,
+    "challenge": "Integrate Firebase Authentication with the App Router.",
+    "param": "day31",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 32,
+    "challenge": "Use Prisma for database ORM with the App Router.",
+    "param": "day32",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 33,
+    "challenge": "Create a payment flow using Stripe with server components.",
+    "param": "day33",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 34,
+    "challenge": "Add a GraphQL API with Apollo Server in App Router.",
+    "param": "day34",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 35,
+    "challenge": "Use Cloudinary for optimized image uploads and transformations.",
+    "param": "day35",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 36,
+    "challenge": "Implement notifications using Pusher or Socket.io.",
+    "param": "day36",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 37,
+    "challenge": "Set up Google Maps integration for dynamic location rendering.",
+    "param": "day37",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 38,
+    "challenge": "Build a comment system with nested replies.",
+    "param": "day38",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 39,
+    "challenge": "Integrate CMS platforms like Contentful or Sanity.",
+    "param": "day39",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 40,
+    "challenge": "Create a subscription-based app with payment gateways.",
+    "param": "day40",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 41,
+    "challenge": "Learn about RSC (React Server Components) optimizations in App Router.",
+    "param": "day41",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 42,
+    "challenge": "Use next/image for advanced image optimization.",
+    "param": "day42",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 43,
+    "challenge": "Implement lazy loading for heavy components.",
+    "param": "day43",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 44,
+    "challenge": "Analyze app performance using Lighthouse and Web Vitals.",
+    "param": "day44",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 45,
+    "challenge": "Optimize font loading with next/font.",
+    "param": "day45",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 46,
+    "challenge": "Add dynamic imports to reduce initial bundle size.",
+    "param": "day46",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 47,
+    "challenge": "Implement request deduplication in server components.",
+    "param": "day47",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 48,
+    "challenge": "Optimize SSR caching with Cache-Control headers.",
+    "param": "day48",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 49,
+    "challenge": "Debug and reduce hydration mismatches.",
+    "param": "day49",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 50,
+    "challenge": "Add CDN for serving static assets efficiently.",
+    "param": "day50",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 51,
+    "challenge": "Learn about security headers in Next.js (next.config.js).",
+    "param": "day51",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 52,
+    "challenge": "Add JWT authentication with the App Router.",
+    "param": "day52",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 53,
+    "challenge": "Secure API endpoints using middleware in the App Router.",
+    "param": "day53",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 54,
+    "challenge": "Implement role-based access control in your app.",
+    "param": "day54",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 55,
+    "challenge": "Add CSRF protection for forms.",
+    "param": "day55",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 56,
+    "challenge": "Secure sensitive routes with HTTPS and Strict Transport Security (HSTS).",
+    "param": "day56",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 57,
+    "challenge": "Handle user sessions securely with HttpOnly cookies.",
+    "param": "day57",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 58,
+    "challenge": "Prevent XSS attacks in dynamic components.",
+    "param": "day58",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 59,
+    "challenge": "Add server-side validation for incoming requests.",
+    "param": "day59",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 60,
+    "challenge": "Use rate-limiting middleware to prevent abuse.",
+    "param": "day60",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 61,
+    "challenge": "Write unit tests for server components with Jest.",
+    "param": "day61",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 62,
+    "challenge": "Test API routes in the App Router.",
+    "param": "day62",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 63,
+    "challenge": "Use React Testing Library for component testing.",
+    "param": "day63",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 64,
+    "challenge": "Mock Server Actions in your tests.",
+    "param": "day64",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 65,
+    "challenge": "Perform E2E testing with Playwright or Cypress.",
+    "param": "day65",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 66,
+    "challenge": "Debug server-side components using node inspect.",
+    "param": "day66",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 67,
+    "challenge": "Add performance monitoring with tools like Sentry.",
+    "param": "day67",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 68,
+    "challenge": "Set up CI/CD pipelines for automated testing.",
+    "param": "day68",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 69,
+    "challenge": "Test client-side hydration for dynamic content.",
+    "param": "day69",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 70,
+    "challenge": "Use storybook for UI component testing.",
+    "param": "day70",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 71,
+    "challenge": "Build a SaaS dashboard with nested layouts.",
+    "param": "day71",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 72,
+    "challenge": "Create a real-time chat application.",
+    "param": "day72",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 73,
+    "challenge": "Build a multi-step form with client-server interactions.",
+    "param": "day73",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 74,
+    "challenge": "Develop a portfolio website with CMS integration.",
+    "param": "day74",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 75,
+    "challenge": "Build a social media app with infinite scrolling.",
+    "param": "day75",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 76,
+    "challenge": "Create an admin dashboard with user roles and permissions.",
+    "param": "day76",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 77,
+    "challenge": "Build a booking system with real-time availability.",
+    "param": "day77",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 78,
+    "challenge": "Create a blog with Markdown and custom styling.",
+    "param": "day78",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 79,
+    "challenge": "Develop a food delivery app with dynamic filtering.",
+    "param": "day79",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 80,
+    "challenge": "Build a productivity tool (e.g., a Kanban board).",
+    "param": "day80",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 81,
+    "challenge": "Implement multi-language support (i18n).",
+    "param": "day81",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 82,
+    "challenge": "Create an offline-first app with Service Workers.",
+    "param": "day82",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 83,
+    "challenge": "Add WebSocket-based real-time updates.",
+    "param": "day83",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 84,
+    "challenge": "Build reusable custom hooks for common use cases.",
+    "param": "day84",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 85,
+    "challenge": "Handle large datasets with virtualization.",
+    "param": "day85",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 86,
+    "challenge": "Integrate AI-powered features (e.g., OpenAI API).",
+    "param": "day86",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 87,
+    "challenge": "Use a monorepo setup with TurboRepo.",
+    "param": "day87",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 88,
+    "challenge": "Optimize for mobile-first responsiveness.",
+    "param": "day88",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 89,
+    "challenge": "Add drag-and-drop functionality using react-beautiful-dnd.",
+    "param": "day89",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 90,
+    "challenge": "Build a PWA (Progressive Web App) with Next.js.",
+    "param": "day90",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 91,
+    "challenge": "Deploy on Vercel and explore platform features.",
+    "param": "day91",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 92,
+    "challenge": "Set up automatic deployments with GitHub Actions.",
+    "param": "day92",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 93,
+    "challenge": "Learn advanced Vercel configurations (vercel.json).",
+    "param": "day93",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 94,
+    "challenge": "Deploy on AWS Amplify or other cloud platforms.",
+    "param": "day94",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 95,
+    "challenge": "Implement multi-region deployments.",
+    "param": "day95",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 96,
+    "challenge": "Use Docker to containerize your Next.js app.",
+    "param": "day96",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 97,
+    "challenge": "Optimize for serverless architecture with App Router.",
+    "param": "day97",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 98,
+    "challenge": "Monitor app health with tools like Datadog.",
+    "param": "day98",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 99,
+    "challenge": "Scale your app using horizontal scaling techniques.",
+    "param": "day99",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  },
+  {
+    "day": 100,
+    "challenge": "Refactor and review all projects for production readiness.",
+    "param": "day100",
+    "date": "",
+    "summary": "",
+    "conclusion": "",
+    "isDone": false
+  }
+]

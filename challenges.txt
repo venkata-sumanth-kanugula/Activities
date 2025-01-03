@@ -1,0 +1,114 @@
+01.01 11:02 PM
+All challenges
+Here’s an Advanced 100 Days of Next.js Challenge focused on the App Router, covering advanced concepts, performance optimizations, real-world use cases, and integrations.
+Days 1–10: Advanced App Router Concepts
+Day 1: Set up a Next.js project using the App Router and understand the folder structure (e.g., /app, /pages).
+Day 2: Learn how to define layouts in the App Router for nested routing.
+Day 3: Create dynamic routes using [param] with the App Router.
+Day 4: Implement loading and error UI using loading.js and error.js.
+Day 5: Understand server and client components. Refactor a page with both.
+Day 6: Build a page with nested dynamic layouts.
+Day 7: Use the useSearchParams hook for query parameters in App Router.
+Day 8: Optimize layouts with shared states across nested pages.
+Day 9: Implement middleware for conditional route protection in the App Router.
+Day 10: Explore API routes in the App Router (route.js files).
+Days 11–20: Server Actions and Data Fetching
+Day 11: Learn Server Actions for direct server-side data mutations.
+Day 12: Create a form with Server Actions for database interactions.
+Day 13: Implement SSR and SSG within the App Router.
+Day 14: Fetch data using the fetch function inside server components.
+Day 15: Use React Query or SWR for data fetching in client components.
+Day 16: Learn advanced caching strategies with ISR (Incremental Static Regeneration).
+Day 17: Create a real-time app using WebSockets in server components.
+Day 18: Fetch data conditionally based on dynamic routes in server components.
+Day 19: Use the revalidate tag in the App Router for dynamic content updates.
+Day 20: Debug data fetching with the App Router using logging tools.
+Days 21–30: State Management in App Router
+Day 21: Explore global state management with Context API in App Router.
+Day 22: Use Zustand for lightweight state management.
+Day 23: Implement Redux with server components in the App Router.
+Day 24: Share state between client and server components.
+Day 25: Persist global state across route changes in App Router.
+Day 26: Handle race conditions in state updates using concurrency.
+Day 27: Integrate Apollo Client for managing state in GraphQL apps.
+Day 28: Use the useReducer hook for complex local state in components.
+Day 29: Combine Server Actions with client-side state updates.
+Day 30: Implement optimistic updates in state management.
+Days 31–40: Real-World Integrations
+Day 31: Integrate Firebase Authentication with the App Router.
+Day 32: Use Prisma for database ORM with the App Router.
+Day 33: Create a payment flow using Stripe with server components.
+Day 34: Add a GraphQL API with Apollo Server in App Router.
+Day 35: Use Cloudinary for optimized image uploads and transformations.
+Day 36: Implement notifications using Pusher or Socket.io.
+Day 37: Set up Google Maps integration for dynamic location rendering.
+Day 38: Build a comment system with nested replies.
+Day 39: Integrate CMS platforms like Contentful or Sanity.
+Day 40: Create a subscription-based app with payment gateways.
+Days 41–50: Performance Optimization
+Day 41: Learn about RSC (React Server Components) optimizations in App Router.
+Day 42: Use next/image for advanced image optimization.
+Day 43: Implement lazy loading for heavy components.
+Day 44: Analyze app performance using Lighthouse and Web Vitals.
+Day 45: Optimize font loading with next/font.
+Day 46: Add dynamic imports to reduce initial bundle size.
+Day 47: Implement request deduplication in server components.
+Day 48: Optimize SSR caching with Cache-Control headers.
+Day 49: Debug and reduce hydration mismatches.
+Day 50: Add CDN for serving static assets efficiently.
+Days 51–60: Security
+Day 51: Learn about security headers in Next.js (next.config.js).
+Day 52: Add JWT authentication with the App Router.
+Day 53: Secure API endpoints using middleware in the App Router.
+Day 54: Implement role-based access control in your app.
+Day 55: Add CSRF protection for forms.
+Day 56: Secure sensitive routes with HTTPS and Strict Transport Security (HSTS).
+Day 57: Handle user sessions securely with HttpOnly cookies.
+Day 58: Prevent XSS attacks in dynamic components.
+Day 59: Add server-side validation for incoming requests.
+Day 60: Use rate-limiting middleware to prevent abuse.
+Days 61–70: Testing and Debugging
+Day 61: Write unit tests for server components with Jest.
+Day 62: Test API routes in the App Router.
+Day 63: Use React Testing Library for component testing.
+Day 64: Mock Server Actions in your tests.
+Day 65: Perform E2E testing with Playwright or Cypress.
+Day 66: Debug server-side components using node inspect.
+Day 67: Add performance monitoring with tools like Sentry.
+Day 68: Set up CI/CD pipelines for automated testing.
+Day 69: Test client-side hydration for dynamic content.
+Day 70: Use storybook for UI component testing.
+Days 71–80: Real-World Applications
+Day 71: Build a SaaS dashboard with nested layouts.
+Day 72: Create a real-time chat application.
+Day 73: Build a multi-step form with client-server interactions.
+Day 74: Develop a portfolio website with CMS integration.
+Day 75: Build a social media app with infinite scrolling.
+Day 76: Create an admin dashboard with user roles and permissions.
+Day 77: Build a booking system with real-time availability.
+Day 78: Create a blog with Markdown and custom styling.
+Day 79: Develop a food delivery app with dynamic filtering.
+Day 80: Build a productivity tool (e.g., a Kanban board).
+Days 81–90: Advanced Features
+Day 81: Implement multi-language support (i18n).
+Day 82: Create an offline-first app with Service Workers.
+Day 83: Add WebSocket-based real-time updates.
+Day 84: Build reusable custom hooks for common use cases.
+Day 85: Handle large datasets with virtualization.
+Day 86: Integrate AI-powered features (e.g., OpenAI API).
+Day 87: Use a monorepo setup with TurboRepo.
+Day 88: Optimize for mobile-first responsiveness.
+Day 89: Add drag-and-drop functionality using react-beautiful-dnd.
+Day 90: Build a PWA (Progressive Web App) with Next.js.
+Days 91–100: Deployment and Scaling
+Day 91: Deploy on Vercel and explore platform features.
+Day 92: Set up automatic deployments with GitHub Actions.
+Day 93: Learn advanced Vercel configurations (vercel.json).
+Day 94: Deploy on AWS Amplify or other cloud platforms.
+Day 95: Implement multi-region deployments.
+Day 96: Use Docker to containerize your Next.js app.
+Day 97: Optimize for serverless architecture with App Router.
+Day 98: Monitor app health with tools like Datadog.
+Day 99: Scale your app using horizontal scaling techniques.
+Day 100: Refactor and review all projects for production readiness.
+Let me know if you’d like detailed guidance for any specific day or concept!
