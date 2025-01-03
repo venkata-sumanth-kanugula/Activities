@@ -1,14 +1,14 @@
 import TopicViewer from "@/components/topicViewer";
 import { Topics } from "@/utils/challenges";
 import { Metadata } from "next";
-import { FC, ReactNode } from "react";
+import { ReactNode } from "react";
 
 export const metadata: Metadata = {
   title: "100 days of coding challenges",
   description: "100 days of coding challenges in advanced Next.Js",
 };
 
-const ChallengesLayout: FC<{ children: ReactNode }> = async ({ children }) => {
+const ChallengesLayout = async ({ children }: { children: ReactNode }) => {
   return (
     <html lang="en">
       <body className="w-[75vw] container py-7">
