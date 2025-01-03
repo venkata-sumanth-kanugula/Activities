@@ -6,11 +6,13 @@ const ChallengesComponents: any = {
 };
 
 const ChallengeRender: FC<{ param: string }> = ({ param }) => {
-  return (
-    <div>
-      <div>{ChallengesComponents[param]}</div>
-    </div>
-  );
+  if (param)
+    return (
+      <div>
+        <div>{ChallengesComponents[param]}</div>
+      </div>
+    );
+  else return null;
 };
 
 export default ChallengeRender;
