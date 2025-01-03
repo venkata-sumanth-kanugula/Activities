@@ -9,7 +9,8 @@ const ChallengeRender: FC<{ param: string }> = ({ param }) => {
   if (param)
     return (
       <div>
-        <div>{ChallengesComponents[param]}</div>
+        {/* <div>{ChallengesComponents[param]}</div> */}
+        {param === "day1" ? <Day1Page /> : <p>{param}</p>}
       </div>
     );
   else return null;

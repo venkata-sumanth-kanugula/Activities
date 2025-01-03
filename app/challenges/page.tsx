@@ -17,7 +17,6 @@ const ChallengePage = () => {
             each.isDone ? (
               <Link
                 href={`/challenges/${each.param}`}
-                aria-disabled={!each.isDone}
                 key={index}
                 className={`bg-secondary_green border-primary_green text-primary_green cursor-pointer rounded border px-4 py-1.5 text-lg font-medium`}
               >{`Day ${index + 1}`}</Link>
