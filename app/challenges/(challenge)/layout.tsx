@@ -1,10 +1,10 @@
+import ScrollToTop from "@/components/scrollToTop";
 import TopicViewer from "@/components/topicViewer";
 import { Topics } from "@/utils/challenges";
+import { ArrowLeftCircleIcon } from "@heroicons/react/24/outline";
 import { Metadata } from "next";
 import Link from "next/link";
 import { ReactNode } from "react";
-import { ArrowLeftCircleIcon } from "@heroicons/react/24/outline";
-import ScrollToTop from "@/components/scrollToTop";
 
 export const metadata: Metadata = {
   title: "100 days of coding challenges",
@@ -17,7 +17,7 @@ const ChallengesLayout = async ({ children }: { children: ReactNode }) => {
       <body className="h-screen max-h-screen">
         <div className="flex items-center justify-center h-[8vh] border-b">
           <Link href="/challenges">
-            <span className="flex items-center bg-secondary_green p-2 rounded-xl gap-2 border border-primary_green">
+            <span className="flex items-center bg-secondary_green p-2 rounded-xl gap-2 hover:gap-3 duration-75 transition border border-primary_green">
               <ArrowLeftCircleIcon className="size-6 text-primary_green" />
               <p className="text-md font-medium text-primary_green">
                 Back to Challenges

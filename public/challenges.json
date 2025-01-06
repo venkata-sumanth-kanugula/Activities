@@ -3,7 +3,7 @@
     "day": 1,
     "challenge": "Set up a Next.js project using the App Router and understand the folder structure.",
     "param": "day1",
-    "date": "02-01-2025",
+    "date": "01-02-2025",
     "isDone": true,
     "summary": [
       {
@@ -39,7 +39,7 @@
     "day": 2,
     "challenge": "Learn how to define layouts in the App Router for nested routing.",
     "param": "day2",
-    "date": "03-01-2025",
+    "date": "01-03-2025",
     "summary": [
       {
         "title": "Defining Layouts in the App Router for Nested Routing",
@@ -66,10 +66,28 @@
     "day": 3,
     "challenge": "Create dynamic routes using [param] with the App Router.",
     "param": "day3",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "date": "01-04-2025",
+    "summary": [
+      {
+        "title": "Creating Dynamic Routes Using [param] with the App Router",
+        "subtitles": [
+          "Understanding Dynamic Segments in Next.js",
+          "Implementing Dynamic Routes with [param]",
+          "Accessing Dynamic Parameters in Components"
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Conclusion on Dynamic Routes with [param] in Next.js App Router",
+        "subtitles": [
+          "Simplifying Route Management with Dynamic Segments",
+          "Enhancing Application Flexibility",
+          "Best Practices for Dynamic Routing in Next.js"
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 4,
