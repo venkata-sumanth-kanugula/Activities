@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 const ChallengesLayout = async ({ children }: { children: ReactNode }) => {
   return (
     <html lang="en">
-      <body className="h-screen max-h-screen">
+      <body>
         <div className="flex items-center justify-center h-[8vh] border-b">
           <Link href="/challenges">
             <span className="flex items-center bg-secondary_green p-2 rounded-xl gap-2 hover:gap-3 duration-75 transition border border-primary_green">

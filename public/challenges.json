@@ -93,10 +93,28 @@
     "day": 4,
     "challenge": "Implement loading and error UI using loading.js and error.js.",
     "param": "day4",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "date": "01-05-2025",
+    "summary": [
+      {
+        "title": "Implementing Loading and Error UI in Next.js App Router",
+        "subtitles": [
+          "Purpose of loading.js and error.js in App Router",
+          "How to implement loading.js for UI feedback during data fetching",
+          "How to implement error.js for displaying error states"
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Effective User Feedback with loading.js and error.js",
+        "subtitles": [
+          "loading.js ensures smooth user experience by providing feedback during asynchronous operations.",
+          "error.js allows for graceful error handling and user-friendly error messages.",
+          "These components enhance the robustness and user experience of Next.js applications."
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 5,

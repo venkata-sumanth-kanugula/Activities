@@ -20,7 +20,7 @@ const ScrollToTopInner = ({
   }, [pathname]);
 
   return (
-    <div ref={scrollableRef} className={className}>
+    <div ref={scrollableRef} className={className} suppressHydrationWarning>
       {children}
     </div>
   );
