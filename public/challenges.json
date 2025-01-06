@@ -3,7 +3,7 @@
     "day": 1,
     "challenge": "Set up a Next.js project using the App Router and understand the folder structure.",
     "param": "day1",
-    "date": "",
+    "date": "02-01-2025",
     "isDone": true,
     "summary": [
       {
@@ -39,9 +39,27 @@
     "day": 2,
     "challenge": "Learn how to define layouts in the App Router for nested routing.",
     "param": "day2",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
+    "date": "03-01-2025",
+    "summary": [
+      {
+        "title": "Defining Layouts in the App Router for Nested Routing",
+        "subtitles": [
+          "Understanding Nested Routing",
+          "Implementing Layouts in the App Router",
+          "Best Practices for Nested Routing Layouts"
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Conclusion on Defining Layouts for Nested Routing",
+        "subtitles": [
+          "Streamlining Component Organization",
+          "Enhancing Reusability with Layouts",
+          "Improving User Experience in Nested Routing"
+        ]
+      }
+    ],
     "isDone": true
   },
   {
@@ -51,7 +69,7 @@
     "date": "",
     "summary": "",
     "conclusion": "",
-    "isDone": true
+    "isDone": false
   },
   {
     "day": 4,
@@ -60,7 +78,7 @@
     "date": "",
     "summary": "",
     "conclusion": "",
-    "isDone": true
+    "isDone": false
   },
   {
     "day": 5,
@@ -69,7 +87,7 @@
     "date": "",
     "summary": "",
     "conclusion": "",
-    "isDone": true
+    "isDone": false
   },
   {
     "day": 6,
@@ -78,7 +96,7 @@
     "date": "",
     "summary": "",
     "conclusion": "",
-    "isDone": true
+    "isDone": false
   },
   {
     "day": 7,
@@ -87,7 +105,7 @@
     "date": "",
     "summary": "",
     "conclusion": "",
-    "isDone": true
+    "isDone": false
   },
   {
     "day": 8,
@@ -96,7 +114,7 @@
     "date": "",
     "summary": "",
     "conclusion": "",
-    "isDone": true
+    "isDone": false
   },
   {
     "day": 9,
@@ -105,7 +123,7 @@
     "date": "",
     "summary": "",
     "conclusion": "",
-    "isDone": true
+    "isDone": false
   },
   {
     "day": 10,
@@ -114,7 +132,7 @@
     "date": "",
     "summary": "",
     "conclusion": "",
-    "isDone": true
+    "isDone": false
   },
   {
     "day": 11,
