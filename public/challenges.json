@@ -120,10 +120,44 @@
     "day": 5,
     "challenge": "Understand server and client components. Refactor a page with both.",
     "param": "day5",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "date": "01-06-2025",
+    "summary": [
+      {
+        "title": "Introduction to Server and Client Components in Next.js",
+        "subtitles": [
+          "Server components are rendered on the server and sent as static HTML.",
+          "Client components are rendered on the client and include interactivity.",
+          "Next.js allows seamless integration of server and client components for optimal performance and user experience."
+        ]
+      },
+      {
+        "title": "Use Cases and Benefits of Server Components in Next.js",
+        "subtitles": [
+          "Ideal for rendering static content and fetching data on the server side.",
+          "Improves performance by reducing JavaScript sent to the client.",
+          "Enhances SEO and page load speed by serving fully rendered HTML."
+        ]
+      },
+      {
+        "title": "When and How to Use Client Components in Next.js",
+        "subtitles": [
+          "Use client components for interactivity like event handling and dynamic state management.",
+          "Client components are necessary for browser-specific APIs such as localStorage or DOM manipulation.",
+          "Mark components with 'use client' directive to enable client-side rendering and logic."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Effective Use of Server and Client Components",
+        "subtitles": [
+          "Server components are ideal for rendering static or server-side data efficiently.",
+          "Client components handle interactivity and browser-specific logic.",
+          "Combining both components ensures optimal performance and user experience in Next.js applications."
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 6,
