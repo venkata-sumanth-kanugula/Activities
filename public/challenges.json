@@ -163,10 +163,28 @@
     "day": 6,
     "challenge": "Build a page with nested dynamic layouts.",
     "param": "day6",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "date": "01-07-2025",
+    "summary": [
+      {
+        "title": "Building a Page with Nested Dynamic Layouts in Next.js",
+        "subtitles": [
+          "Dynamic layouts allow pages to share reusable components and structures.",
+          "Nested layouts enable individual sections of a page to have specific layouts.",
+          "Next.js App Router's file-based routing simplifies the creation and management of nested layouts."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Implementing Nested Dynamic Layouts",
+        "subtitles": [
+          "Nested dynamic layouts enhance reusability and maintainability in Next.js applications.",
+          "They help streamline page-specific and global designs within a structured framework.",
+          "Proper use of layouts ensures consistency and improves the developer experience."
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 7,
