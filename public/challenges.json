@@ -221,10 +221,28 @@
     "day": 8,
     "challenge": "Optimize layouts with shared states across nested pages.",
     "param": "day8",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "date": "01-09-2025",
+    "summary": [
+      {
+        "title": "Optimizing Layouts with Shared States Across Nested Pages",
+        "subtitles": [
+          "Shared layouts help maintain state across multiple nested pages.",
+          "Next.js App Router provides file-based layout support for state persistence.",
+          "Using React Context or other state management libraries ensures efficient state sharing."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Efficient State Management in Nested Layouts",
+        "subtitles": [
+          "Shared layouts streamline UI consistency and improve user experience.",
+          "State persistence across nested pages reduces unnecessary re-renders and data fetching.",
+          "Combining layouts with shared state management optimizes performance in complex applications."
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 9,
