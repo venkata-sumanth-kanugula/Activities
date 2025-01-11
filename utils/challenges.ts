@@ -13,6 +13,7 @@ export interface IChallengeJSON {
   isDone: boolean;
   summary: string | IChallengeTask[];
   conclusion: string | IChallengeTask[];
+  searchParams?: any;
 }
 
 export const ChallengesParams = ChallengesJSON.filter(
@@ -25,10 +26,11 @@ export const GetChallengeDataByParam = (param: string) => {
 };
 
 export const ChallengesRoutes = ChallengesJSON.map(
-  ({ param, isDone, challenge }) => ({
+  ({ param, isDone, challenge, searchParams }) => ({
     param,
     isDone,
     challenge,
+    searchParams,
   })
 );
 

@@ -190,10 +190,32 @@
     "day": 7,
     "challenge": "Use the useSearchParams hook for query parameters in App Router.",
     "param": "day7",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "searchParams": {
+      "challenge": "Use the useSearchParams hook for query parameters in App Router.",
+      "day": 7
+    },
+    "date": "01-08-2025",
+    "summary": [
+      {
+        "title": "Using the useSearchParams Hook for Query Parameters in Next.js App Router",
+        "subtitles": [
+          "The useSearchParams hook allows easy access to query parameters in Next.js App Router.",
+          "It provides a read-only interface to handle query strings in server and client components.",
+          "Simplifies dynamic routing by enabling retrieval and manipulation of URL parameters."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Leveraging useSearchParams for Query Parameters",
+        "subtitles": [
+          "The useSearchParams hook improves query parameter management in Next.js applications.",
+          "It is ideal for dynamic routing scenarios requiring query string handling.",
+          "Combining it with Next.js features ensures seamless navigation and user experience."
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 8,
