@@ -1,8 +1,8 @@
 "use client";
+import { SharedContext } from "@/app/challenges/(challenge)/day8/layout";
 import SubHeading from "@/components/subHeading";
 import SyntaxPage from "@/components/syntax";
 import { useContext } from "react";
-import { SharedContext } from "./sharedContext.component";
 
 const SharedStateComponent = () => {
   const [sharedState, handleSharedState] = useContext(SharedContext);
