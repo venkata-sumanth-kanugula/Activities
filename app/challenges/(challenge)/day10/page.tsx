@@ -1,0 +1,30 @@
+import SubHeading from '@/components/subHeading';
+import SyntaxPage from '@/components/syntax';
+import { GetFileData } from '@/utils/getFileData';
+import React from 'react';
+
+const api_url = "http://localhost:3000/api/day10";
+const GetApiData = async (method: "GET" | "POST", data?: any) => {
+    const response = await fetch(api_url, { method, body: JSON.stringify(data), cache: "no-store" });
+    const result = await response.json();
+    return result;
+}
+
+const Day10Page = async () => {
+    const getData = await GetApiData("GET");
+    const postData = await GetApiData("POST", { items: ["React.js", "Next.js", "Tailwind"] });
+    const fileData = GetFileData("/app/challenges/(challenge)/day10/page.tsx");
+    const apiFileData = GetFileData("/app/api/day10/route.ts");
+    return (
+        <div className='flex flex-col gap-4'>
+            <h1 className='text-xl font-medium'>Day 10 Page</h1>
+            <SubHeading>Output</SubHeading>
+            <SyntaxPage fileData={`const api_url = ${api_url}\n${JSON.stringify(getData, null, 2)}`} syntaxTitle='GET Method response' isShowSubHeading={false} />
+            <SyntaxPage fileData={`const api_url = ${api_url}\n${JSON.stringify(postData, null, 2)}`} syntaxTitle='POST Method response' isShowSubHeading={false} />
+            <SyntaxPage fileData={fileData} syntaxTitle={"/app/challenges/(challenge)/day10/page.tsx"} isCopyData />
+            <SyntaxPage fileData={apiFileData} syntaxTitle={"/app/api/day10/route.ts"} isCopyData />
+        </div>
+    )
+}
+
+export default Day10Page

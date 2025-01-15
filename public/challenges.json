@@ -275,10 +275,28 @@
     "day": 10,
     "challenge": "Explore API routes in the App Router (route.js files).",
     "param": "day10",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "date": "01-11-2025",
+    "summary": [
+      {
+        "title": "Explore API routes in the App Router (route.js files)",
+        "subtitles": [
+          "What are API routes in the App Router",
+          "How to create and use route.js files",
+          "Features and examples of API routes"
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Explore API routes in the App Router (route.js files)",
+        "subtitles": [
+          "Simplify server-side logic with colocated API routes",
+          "Build modular and maintainable applications",
+          "Flexible usage for authentication, database queries, and custom logic"
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 11,
