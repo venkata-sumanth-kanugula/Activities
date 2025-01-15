@@ -1,14 +1,14 @@
 import { NextRequest, NextResponse } from "next/server";
-import { userTypes } from "./app/challenges/(challenge)/day9/page";
+import { UserTypesData } from "./utils/challenges";
 
 export async function middleware(request: NextRequest) {
   const pathName = request.nextUrl.pathname;
 
   if (pathName.includes("/challenges/day9")) {
-    const userTypesArray = userTypes.map((each) => each.type);
+    const userTypesArray = UserTypesData.map((each) => each.type);
 
     let userType = request.nextUrl.pathname.split("/").pop();
-    const userTypeData = userTypes.find((u) => u.type === userType);
+    const userTypeData = UserTypesData.find((u) => u.type === userType);
 
 
     if (pathName === "/challenges/day9") {

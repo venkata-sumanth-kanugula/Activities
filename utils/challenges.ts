@@ -39,3 +39,12 @@ export const Topics = {
   SUMMARY: "SUMMARY",
   CONCLUSION: "CONCLUSION",
 };
+
+
+export const UserTypesData = [
+  { type: "Admin", color: "#8E44AD", isEnabled: true },
+  { type: "Editor", color: "#3498DB", isEnabled: true },
+  { type: "Viewer", color: "#2ECC71", isEnabled: true },
+  { type: "Guest", color: "#F1C40F", isEnabled: true },
+  { type: "Moderator", color: "red", isEnabled: false },
+];
