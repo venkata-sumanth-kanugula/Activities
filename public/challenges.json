@@ -248,10 +248,28 @@
     "day": 9,
     "challenge": "Implement middleware for conditional route protection in the App Router.",
     "param": "day9",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "date": "01-10-2025",
+    "summary": [
+      {
+        "title": "Middleware for Conditional Route Protection in Next.js App Router",
+        "subtitles": [
+          "Middleware allows inspection and modification of requests before reaching the server or route handler.",
+          "It enables implementing route protection by checking conditions like authentication, roles, or permissions.",
+          "By using middleware, unauthorized users can be redirected, or specific pages can be blocked based on conditions."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Effective Use of Middleware for Secure Routes",
+        "subtitles": [
+          "Middleware provides a centralized and efficient way to enforce route-level security.",
+          "Conditional checks improve user experience by redirecting users to appropriate pages based on their access level.",
+          "Combining middleware with other features like cookies or session storage enhances application security and scalability."
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 10,
