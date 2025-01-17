@@ -1,7 +1,6 @@
 import { ITodoData } from "@/app/challenges/(challenge)/day11/lib";
 import { NextRequest, NextResponse } from "next/server";
-import { writeFileSync } from "node:fs";
-import { readFile } from "node:fs/promises";
+import { writeFileSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { v4 as uuidv4 } from 'uuid';
 
@@ -10,7 +9,8 @@ const getJoinedPath = () => path.join(process.cwd(), filePath);
 const getJSONData = async () => {
     try {
         const joinedPath = getJoinedPath();
-        const jsonData = await readFile(joinedPath, "utf-8");
+        const jsonData = readFileSync(joinedPath, "utf-8");
+        console.log({ jsonData }, "😂😂😂😂😂😂")
         return JSON.parse(jsonData) || [];
     } catch (error) {
         return [];
