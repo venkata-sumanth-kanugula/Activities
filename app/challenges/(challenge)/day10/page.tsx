@@ -6,16 +6,17 @@
 // import { getCurrentOrigin } from '../day11/lib';
 // import { headers } from 'next/headers';
 
-// const getApiUrl = async () => {
-//     const customHeaders = await headers()
-//     const host = customHeaders.get("host");
-//     const protocol = host?.includes("localhost") ? "http" : "https";
-//     const origin = `${protocol}://${host}`;
-//     const api_url = `${origin}/api/day10`;
-//     return api_url;
+const getApiUrl = async () => {
+    const customHeaders = await headers()
+    const host = customHeaders.get("host");
+    const protocol = host?.includes("localhost") ? "http" : "https";
+    const origin = `${protocol}://${host}`;
+    const api_url = `${origin}/api/day10`;
+    return api_url;
 
-// }
+}
 
+import { headers } from 'next/headers';
 // const GetApiData = async (api_url: string, method: "GET" | "POST", data?: any) => {
 //     const response = await fetch(api_url, { method, body: JSON.stringify(data), cache: "no-store" });
 //     const result = await response.json();
@@ -47,9 +48,15 @@
 
 import React from 'react'
 
-const Day10Page = () => {
+const Day10Page = async () => {
+    const api_url = await getApiUrl();
+    const response = await fetch(api_url, { cache: "no-store" });
+    const getData = await response.json();
     return (
-        <div>Day10Page</div>
+        <div>
+            <h1>Day10Pagee</h1>
+            <p>{JSON.stringify(getData, null, 2)}</p>
+        </div>
     )
 }
 
