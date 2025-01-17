@@ -46,12 +46,17 @@
 // export default Day10Page
 
 
-import React from 'react'
+import React from 'react';
 
-const Day10Page = async () => {
+const getApiHandlerData = async () => {
     const api_url = `https://activities-git-stage-sumanthvenkatas-projects.vercel.app/api/day10`;
     const response = await fetch(api_url, { cache: "no-store" });
-    const getData = await response.json();
+    const result = await response.json();
+
+}
+
+const Day10Page = async () => {
+    const getData = await getApiHandlerData();
     return (
         <div>
             <h1>Day10Pagee</h1>
