@@ -11,6 +11,7 @@ export async function getCurrentOrigin() {
 
 const getApiUrl = async () => {
     const origin = await getCurrentOrigin();
+    console.log(origin, "😂😂😂origin😂😂")
     return `${origin}/api/day11`;
 }
 
