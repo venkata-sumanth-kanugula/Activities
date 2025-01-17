@@ -46,14 +46,9 @@
 // export default Day10Page
 
 
+import { getApiHandlerData } from '@/utils/day10Utils';
 import React from 'react';
 
-const getApiHandlerData = async () => {
-    const api_url = `https://activities-git-stage-sumanthvenkatas-projects.vercel.app/api/day10`;
-    const response = await fetch(api_url, { cache: "no-store" });
-    const result = await response.json();
-
-}
 
 const Day10Page = async () => {
     const getData = await getApiHandlerData();
