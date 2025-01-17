@@ -5,7 +5,7 @@ import { headers } from "next/headers";
 export async function getCurrentOrigin() {
     const customHeaders = await headers()
     const host = customHeaders.get("host");
-    const protocol = customHeaders.get("x-forwarded-proto") || "http";
+    const protocol = host?.includes("localhost") ? "http" : "https";
     return `${protocol}://${host}`;
 }
 
@@ -33,8 +33,8 @@ export interface ITodos extends ICommonResponse {
 }
 
 export const GetTodos = async (): Promise<ITodos> => {
+    const api_url = await getApiUrl();
     try {
-        const api_url = await getApiUrl();
 
         const response = await fetch(api_url, { cache: "no-store" });
         const result = await response.json()
@@ -45,8 +45,8 @@ export const GetTodos = async (): Promise<ITodos> => {
 }
 
 export const PostTodo = async ({ todo }: ITodoData): Promise<ICommonResponse> => {
+    const api_url = await getApiUrl();
     try {
-        const api_url = await getApiUrl();
         const response = await fetch(api_url, { cache: "no-store", method: "POST", body: JSON.stringify({ todo }) });
         const result = await response.json();
         revalidatePath("/challenges/day11");
@@ -57,8 +57,8 @@ export const PostTodo = async ({ todo }: ITodoData): Promise<ICommonResponse> =>
 }
 
 export const UpdateTodo = async (id: string): Promise<ICommonResponse> => {
+    const api_url = await getApiUrl();
     try {
-        const api_url = await getApiUrl();
         const response = await fetch(api_url, { cache: "no-store", method: "PATCH", body: JSON.stringify({ id }) });
         const result = await response.json();
         revalidatePath("/challenges/day11");
@@ -69,8 +69,8 @@ export const UpdateTodo = async (id: string): Promise<ICommonResponse> => {
 }
 
 export const DeleteTodo = async (id: string): Promise<ICommonResponse> => {
+    const api_url = await getApiUrl();
     try {
-        const api_url = await getApiUrl();
         const response = await fetch(api_url, { cache: "no-store", method: "DELETE", body: JSON.stringify({ id }) });
         const result = await response.json();
         revalidatePath("/challenges/day11");
