@@ -2,15 +2,17 @@ import SubHeading from '@/components/subHeading';
 import SyntaxPage from '@/components/syntax';
 import { GetFileData } from '@/utils/getFileData';
 import React from 'react';
+import { getCurrentOrigin } from '../day11/lib';
 
-const api_url = "http://localhost:3000/api/day10";
 const GetApiData = async (method: "GET" | "POST", data?: any) => {
+    const api_url = `${await getCurrentOrigin()}/api/day10`;
     const response = await fetch(api_url, { method, body: JSON.stringify(data), cache: "no-store" });
     const result = await response.json();
     return result;
 }
 
 const Day10Page = async () => {
+    const api_url = `${await getCurrentOrigin()}/api/day10`;
     const getData = await GetApiData("GET");
     const postData = await GetApiData("POST", { items: ["React.js", "Next.js", "Tailwind"] });
     const fileData = GetFileData("/app/challenges/(challenge)/day10/page.tsx");
