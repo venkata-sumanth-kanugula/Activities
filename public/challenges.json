@@ -302,10 +302,28 @@
     "day": 11,
     "challenge": "Learn Server Actions for direct server-side data mutations.",
     "param": "day11",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "date": "01-12-2025",
+    "summary": [
+      {
+        "title": "Learn Server Actions for Direct Server-Side Data Mutations",
+        "subtitles": [
+          "What are Server Actions in Next.js App Router",
+          "How Server Actions enable direct data mutations",
+          "Integrating Server Actions with forms and components"
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Key Takeaways on Server Actions for Data Mutations",
+        "subtitles": [
+          "Simplify server-side data mutations with Server Actions",
+          "Enhance performance by reducing client-server interactions",
+          "Seamlessly handle form submissions and server logic in Next.js"
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 12,

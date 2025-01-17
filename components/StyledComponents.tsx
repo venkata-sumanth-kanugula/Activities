@@ -2,7 +2,7 @@
 import { ArrowLeftIcon } from "@heroicons/react/24/outline";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { FC } from "react";
+import { FC, ReactNode, useEffect, useState } from "react";
 
 export const GoBackButton: FC<{ routeUrl?: string }> = ({ routeUrl }) => {
   const router = useRouter();
@@ -26,3 +26,10 @@ export const GoBackButton: FC<{ routeUrl?: string }> = ({ routeUrl }) => {
       </button>
     );
 };
+
+export const HydrateComponent: FC<{ children: ReactNode }> = (props) => {
+  const [isMounted, setIsMounted] = useState(false);
+  useEffect(() => { setIsMounted(true) }, []);
+  if (isMounted) return props.children;
+  else return <></>
+}
