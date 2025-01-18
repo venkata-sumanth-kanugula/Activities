@@ -50,7 +50,8 @@ export async function POST(request: NextRequest) {
 
         const todoRecord = { id: await generateUUid(), todo, isCompleted: false }
         jsonData.push(todoRecord);
-        writeFileSync(filePath, JSON.stringify(jsonData, null, 2), "utf-8");
+        const joinedPath = getJoinedPath();
+        writeFileSync(joinedPath, JSON.stringify(jsonData, null, 2), "utf-8");
         return NextResponse.json({ message: "Added successfully", success: true })
     } catch (error) {
         return NextResponse.json({ message: "Something went wrong!", error: true }, { status: 400 })
