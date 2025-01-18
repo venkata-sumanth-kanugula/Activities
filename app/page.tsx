@@ -14,7 +14,8 @@ import React from 'react';
 
 
 const Day10Page = async () => {
-  // const getData = await getApiHandlerData2();
+  const data = await getApiHandlerData2();
+  console.log({ data }, "😂😂😂😂😂😂😂");
   return (
     <div>
       <h1>Index page = {process.env.NEXT_PUBLIC_BASE_URL}</h1>
