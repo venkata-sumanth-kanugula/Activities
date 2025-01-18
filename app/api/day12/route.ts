@@ -1,5 +1,4 @@
 import prismaClient from "@/app/challenges/(challenge)/day12/prismaClient";
-import { error } from "console";
 import { NextRequest, NextResponse } from "next/server";
 
 export async function GET(request: NextRequest) {
@@ -19,7 +18,7 @@ export async function POST(request: NextRequest) {
         }
 
         const postTodo = await prismaClient.todos.create({
-            data: { todo, isCompleted: false }
+            data: { todo, isCompleted: false, createdAt: new Date().toISOString() }
         });
         return NextResponse.json({ message: "Todo created Successfully", success: true, data: postTodo }, { status: 200 });
     } catch (error: any) {
