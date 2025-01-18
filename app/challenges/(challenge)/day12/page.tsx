@@ -2,11 +2,11 @@ import React from 'react'
 import { CreateTodoPrisma, DeleteteTodoPrisma, GetTodoPrisma, UpdateTodoPrisma } from './lib'
 import AddTodoForm from '@/components/challenges/day11/addTodoForm';
 import TodoViewer from '@/components/challenges/day11/todoViewer';
+import prismaClient from './prismaClient';
 
 const Day12Page = async () => {
-    const response = await GetTodoPrisma();
-    const { data: todosData } = response;
-    console.log({ response }, "😂😂😂😂😂😂😂😂")
+    const todosData = await prismaClient.todos.findMany();
+    console.log({ todosData }, "😂😂😂😂😂😂😂😂")
     return (
         <div>
             <h1 className='text-2xl mb-4 font-semibold text-center'>Todo task using server actions and mutations</h1>
