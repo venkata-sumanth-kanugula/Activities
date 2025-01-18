@@ -11,7 +11,11 @@ interface ITodoPrisma extends ICommonResponse {
 
 export const GetTodoPrisma = async (): Promise<ITodoPrisma> => {
     try {
-        const response = await fetch(api_url, { cache: "no-store", })
+        const response = await fetch(api_url, { cache: "no-store", });
+
+        if (!response.ok) {
+            return { message: "error occured....", error: true, data: [] };
+        }
         const result = await response.json();
         return result;
     } catch (error: any) {
