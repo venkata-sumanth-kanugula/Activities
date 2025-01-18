@@ -17,7 +17,7 @@ const Day10Page = async () => {
   const getData = await getApiHandlerData2();
   return (
     <div>
-      <h1>Index page</h1>
+      <h1>Index page = {process.env.NEXT_PUBLIC_BASE_URL}</h1>
       <p>{JSON.stringify(getData, null, 2)}</p>
     </div>
   )
