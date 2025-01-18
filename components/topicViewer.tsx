@@ -13,9 +13,14 @@ const TopicViewer: FC<{ topic: string[] }> = ({ topic }) => {
   return (
     <div>
       {topic.includes(Topics.HEADING) && (
-        <h1 className="font-bold text-3xl text-center mb-8">
-          {`Day${challengeData?.day} - ${challengeData?.challenge}`}
-        </h1>
+        <div className="mb-8">
+          <p className="text-right pb-1 font-medium text-slate-400">
+            {new Date(challengeData?.date).toDateString()}
+          </p>
+          <h1 className="font-bold text-3xl text-center ">
+            {`Day${challengeData?.day} - ${challengeData?.challenge}`}
+          </h1>
+        </div>
       )}
       {topic.includes(Topics.SUMMARY) && challengeData?.summary && (
         <section className="bg-[#ebebeb] border border-gray-300 rounded-[8px] px-5 py-4">

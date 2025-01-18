@@ -8,11 +8,12 @@ const SyntaxPage: FC<{
   fileData: any;
   syntaxTitle?: string;
   isCopyData?: boolean;
-}> = ({ fileData, syntaxTitle, isCopyData }) => {
+  isShowSubHeading?: boolean;
+}> = ({ fileData, syntaxTitle, isCopyData, isShowSubHeading = true }) => {
   if (fileData)
     return (
       <div>
-        <SubHeading>Sample Code</SubHeading>
+        {isShowSubHeading && <SubHeading>Sample Code</SubHeading>}
         <div className="border-slate-400 bg-slate-400 border-2 rounded-[8px]">
           {(syntaxTitle || isCopyData) && (
             <div className="flex items-center flex-row justify-between bg-slate-400 px-2 py-2 rounded-tl-[8px] rounded-tr-[8px]">

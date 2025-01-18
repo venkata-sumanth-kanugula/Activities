@@ -1,22 +1,15 @@
-import fs from "fs";
-import path from "path";
+import Practice from "@/components/challenges/day1/practice";
 import SubHeading from "@/components/subHeading";
 import SyntaxPage from "@/components/syntax";
-import Practice from "@/components/day1/practice";
+import { GetFileData } from "@/utils/getFileData";
 
 const Day1Page = () => {
-  const filePath = path.join(
-    process.cwd(),
-    "components",
-    "day1",
-    "practice.tsx"
-  );
-  const fileData = fs.readFileSync(filePath, "utf-8");
+  const fileData = GetFileData("/components/challenges/day1/practice.tsx");
   return (
     <div className="flex gap-5 flex-col">
       <SyntaxPage
         fileData={fileData}
-        syntaxTitle="/components/day1/practice.tsx"
+        syntaxTitle="/components/challenges/day1/practice.tsx"
         isCopyData
       />
       <div>

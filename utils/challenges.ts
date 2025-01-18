@@ -13,6 +13,7 @@ export interface IChallengeJSON {
   isDone: boolean;
   summary: string | IChallengeTask[];
   conclusion: string | IChallengeTask[];
+  searchParams?: any;
 }
 
 export const ChallengesParams = ChallengesJSON.filter(
@@ -25,10 +26,11 @@ export const GetChallengeDataByParam = (param: string) => {
 };
 
 export const ChallengesRoutes = ChallengesJSON.map(
-  ({ param, isDone, challenge }) => ({
+  ({ param, isDone, challenge, searchParams }) => ({
     param,
     isDone,
     challenge,
+    searchParams,
   })
 );
 
@@ -37,3 +39,12 @@ export const Topics = {
   SUMMARY: "SUMMARY",
   CONCLUSION: "CONCLUSION",
 };
+
+
+export const UserTypesData = [
+  { type: "Admin", color: "#8E44AD", isEnabled: true },
+  { type: "Editor", color: "#3498DB", isEnabled: true },
+  { type: "Viewer", color: "#2ECC71", isEnabled: true },
+  { type: "Guest", color: "#F1C40F", isEnabled: true },
+  { type: "Moderator", color: "red", isEnabled: false },
+];

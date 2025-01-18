@@ -3,7 +3,7 @@
     "day": 1,
     "challenge": "Set up a Next.js project using the App Router and understand the folder structure.",
     "param": "day1",
-    "date": "",
+    "date": "01-02-2025",
     "isDone": true,
     "summary": [
       {
@@ -39,100 +39,318 @@
     "day": 2,
     "challenge": "Learn how to define layouts in the App Router for nested routing.",
     "param": "day2",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
+    "date": "01-03-2025",
+    "summary": [
+      {
+        "title": "Defining Layouts in the App Router for Nested Routing",
+        "subtitles": [
+          "Understanding Nested Routing",
+          "Implementing Layouts in the App Router",
+          "Best Practices for Nested Routing Layouts"
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Conclusion on Defining Layouts for Nested Routing",
+        "subtitles": [
+          "Streamlining Component Organization",
+          "Enhancing Reusability with Layouts",
+          "Improving User Experience in Nested Routing"
+        ]
+      }
+    ],
     "isDone": true
   },
   {
     "day": 3,
     "challenge": "Create dynamic routes using [param] with the App Router.",
     "param": "day3",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
+    "date": "01-04-2025",
+    "summary": [
+      {
+        "title": "Creating Dynamic Routes Using [param] with the App Router",
+        "subtitles": [
+          "Understanding Dynamic Segments in Next.js",
+          "Implementing Dynamic Routes with [param]",
+          "Accessing Dynamic Parameters in Components"
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Conclusion on Dynamic Routes with [param] in Next.js App Router",
+        "subtitles": [
+          "Simplifying Route Management with Dynamic Segments",
+          "Enhancing Application Flexibility",
+          "Best Practices for Dynamic Routing in Next.js"
+        ]
+      }
+    ],
     "isDone": true
   },
   {
     "day": 4,
     "challenge": "Implement loading and error UI using loading.js and error.js.",
     "param": "day4",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
+    "date": "01-05-2025",
+    "summary": [
+      {
+        "title": "Implementing Loading and Error UI in Next.js App Router",
+        "subtitles": [
+          "Purpose of loading.js and error.js in App Router",
+          "How to implement loading.js for UI feedback during data fetching",
+          "How to implement error.js for displaying error states"
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Effective User Feedback with loading.js and error.js",
+        "subtitles": [
+          "loading.js ensures smooth user experience by providing feedback during asynchronous operations.",
+          "error.js allows for graceful error handling and user-friendly error messages.",
+          "These components enhance the robustness and user experience of Next.js applications."
+        ]
+      }
+    ],
     "isDone": true
   },
   {
     "day": 5,
     "challenge": "Understand server and client components. Refactor a page with both.",
     "param": "day5",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
+    "date": "01-06-2025",
+    "summary": [
+      {
+        "title": "Introduction to Server and Client Components in Next.js",
+        "subtitles": [
+          "Server components are rendered on the server and sent as static HTML.",
+          "Client components are rendered on the client and include interactivity.",
+          "Next.js allows seamless integration of server and client components for optimal performance and user experience."
+        ]
+      },
+      {
+        "title": "Use Cases and Benefits of Server Components in Next.js",
+        "subtitles": [
+          "Ideal for rendering static content and fetching data on the server side.",
+          "Improves performance by reducing JavaScript sent to the client.",
+          "Enhances SEO and page load speed by serving fully rendered HTML."
+        ]
+      },
+      {
+        "title": "When and How to Use Client Components in Next.js",
+        "subtitles": [
+          "Use client components for interactivity like event handling and dynamic state management.",
+          "Client components are necessary for browser-specific APIs such as localStorage or DOM manipulation.",
+          "Mark components with 'use client' directive to enable client-side rendering and logic."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Effective Use of Server and Client Components",
+        "subtitles": [
+          "Server components are ideal for rendering static or server-side data efficiently.",
+          "Client components handle interactivity and browser-specific logic.",
+          "Combining both components ensures optimal performance and user experience in Next.js applications."
+        ]
+      }
+    ],
     "isDone": true
   },
   {
     "day": 6,
     "challenge": "Build a page with nested dynamic layouts.",
     "param": "day6",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
+    "date": "01-07-2025",
+    "summary": [
+      {
+        "title": "Building a Page with Nested Dynamic Layouts in Next.js",
+        "subtitles": [
+          "Dynamic layouts allow pages to share reusable components and structures.",
+          "Nested layouts enable individual sections of a page to have specific layouts.",
+          "Next.js App Router's file-based routing simplifies the creation and management of nested layouts."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Implementing Nested Dynamic Layouts",
+        "subtitles": [
+          "Nested dynamic layouts enhance reusability and maintainability in Next.js applications.",
+          "They help streamline page-specific and global designs within a structured framework.",
+          "Proper use of layouts ensures consistency and improves the developer experience."
+        ]
+      }
+    ],
     "isDone": true
   },
   {
     "day": 7,
     "challenge": "Use the useSearchParams hook for query parameters in App Router.",
     "param": "day7",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
+    "searchParams": {
+      "challenge": "Use the useSearchParams hook for query parameters in App Router.",
+      "day": 7
+    },
+    "date": "01-08-2025",
+    "summary": [
+      {
+        "title": "Using the useSearchParams Hook for Query Parameters in Next.js App Router",
+        "subtitles": [
+          "The useSearchParams hook allows easy access to query parameters in Next.js App Router.",
+          "It provides a read-only interface to handle query strings in server and client components.",
+          "Simplifies dynamic routing by enabling retrieval and manipulation of URL parameters."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Leveraging useSearchParams for Query Parameters",
+        "subtitles": [
+          "The useSearchParams hook improves query parameter management in Next.js applications.",
+          "It is ideal for dynamic routing scenarios requiring query string handling.",
+          "Combining it with Next.js features ensures seamless navigation and user experience."
+        ]
+      }
+    ],
     "isDone": true
   },
   {
     "day": 8,
     "challenge": "Optimize layouts with shared states across nested pages.",
     "param": "day8",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
+    "date": "01-09-2025",
+    "summary": [
+      {
+        "title": "Optimizing Layouts with Shared States Across Nested Pages",
+        "subtitles": [
+          "Shared layouts help maintain state across multiple nested pages.",
+          "Next.js App Router provides file-based layout support for state persistence.",
+          "Using React Context or other state management libraries ensures efficient state sharing."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Efficient State Management in Nested Layouts",
+        "subtitles": [
+          "Shared layouts streamline UI consistency and improve user experience.",
+          "State persistence across nested pages reduces unnecessary re-renders and data fetching.",
+          "Combining layouts with shared state management optimizes performance in complex applications."
+        ]
+      }
+    ],
     "isDone": true
   },
   {
     "day": 9,
     "challenge": "Implement middleware for conditional route protection in the App Router.",
     "param": "day9",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
+    "date": "01-10-2025",
+    "summary": [
+      {
+        "title": "Middleware for Conditional Route Protection in Next.js App Router",
+        "subtitles": [
+          "Middleware allows inspection and modification of requests before reaching the server or route handler.",
+          "It enables implementing route protection by checking conditions like authentication, roles, or permissions.",
+          "By using middleware, unauthorized users can be redirected, or specific pages can be blocked based on conditions."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Effective Use of Middleware for Secure Routes",
+        "subtitles": [
+          "Middleware provides a centralized and efficient way to enforce route-level security.",
+          "Conditional checks improve user experience by redirecting users to appropriate pages based on their access level.",
+          "Combining middleware with other features like cookies or session storage enhances application security and scalability."
+        ]
+      }
+    ],
     "isDone": true
   },
   {
     "day": 10,
     "challenge": "Explore API routes in the App Router (route.js files).",
     "param": "day10",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
+    "date": "01-11-2025",
+    "summary": [
+      {
+        "title": "Explore API routes in the App Router (route.js files)",
+        "subtitles": [
+          "What are API routes in the App Router",
+          "How to create and use route.js files",
+          "Features and examples of API routes"
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Explore API routes in the App Router (route.js files)",
+        "subtitles": [
+          "Simplify server-side logic with colocated API routes",
+          "Build modular and maintainable applications",
+          "Flexible usage for authentication, database queries, and custom logic"
+        ]
+      }
+    ],
     "isDone": true
   },
   {
     "day": 11,
     "challenge": "Learn Server Actions for direct server-side data mutations.",
     "param": "day11",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "date": "01-12-2025",
+    "summary": [
+      {
+        "title": "Learn Server Actions for Direct Server-Side Data Mutations",
+        "subtitles": [
+          "What are Server Actions in Next.js App Router",
+          "How Server Actions enable direct data mutations",
+          "Integrating Server Actions with forms and components"
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Key Takeaways on Server Actions for Data Mutations",
+        "subtitles": [
+          "Simplify server-side data mutations with Server Actions",
+          "Enhance performance by reducing client-server interactions",
+          "Seamlessly handle form submissions and server logic in Next.js"
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 12,
     "challenge": "Create a form with Server Actions for database interactions.",
     "param": "day12",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "date": "01-13-2025",
+    "summary": [
+      {
+        "title": "Create a Form with Server Actions for Database Interactions using Prisma and MongoDB",
+        "subtitles": [
+          "Introduction to Prisma and MongoDB integration in Next.js",
+          "Leveraging Server Actions for form handling and database mutations",
+          "Streamlining database interactions with Prisma in Next.js App Router"
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Key Takeaways on Using Prisma and MongoDB with Server Actions",
+        "subtitles": [
+          "Simplify database interactions in Next.js with Prisma and MongoDB",
+          "Enhance server-side efficiency using Server Actions for form handling",
+          "Build scalable applications with Prisma ORM in the Next.js App Router"
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 13,

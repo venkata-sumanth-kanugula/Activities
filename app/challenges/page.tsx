@@ -8,6 +8,18 @@ export const metadata: Metadata = {
 };
 
 const ChallengePage = () => {
+  const getSearchParams = (searchParams: any) => {
+    if (searchParams && !!Object.keys(searchParams)?.length) {
+      let params = new URLSearchParams();
+      Object.entries(searchParams).forEach(
+        ([key, value]: string[] | any, index: number) => {
+          params.set(key, value);
+        }
+      );
+      return params;
+    } else return "";
+  };
+
   return (
     <div className="w-[50vw] mx-auto min-h-screen max-h-full">
       <div className="flex flex-col items-center justify-center min-h-screen max-h-full  gap-10">
@@ -16,7 +28,14 @@ const ChallengePage = () => {
           {ChallengesRoutes.map((each, index) =>
             each.isDone ? (
               <Link
-                href={`/challenges/${each.param}`}
+                href={
+                  each?.searchParams &&
+                  !!Object.keys(each?.searchParams)?.length
+                    ? `/challenges/${each.param}?${getSearchParams(
+                        each?.searchParams
+                      )}`
+                    : `/challenges/${each.param}`
+                }
                 key={index}
                 className={`bg-secondary_green border-primary_green text-primary_green cursor-pointer rounded border px-4 py-1.5 text-lg font-medium`}
               >{`Day ${index + 1}`}</Link>

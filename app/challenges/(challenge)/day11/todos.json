@@ -1,0 +1,12 @@
+[
+  {
+    "id": "e765ad65-a49a-4a82-9de8-b5c40ff6d599",
+    "todo": "hello there",
+    "isCompleted": false
+  },
+  {
+    "id": "28c87821-1a86-4bcb-b31e-5a39d9e52313",
+    "todo": "Day11 - Learn Server Actions for direct server-side data mutations.",
+    "isCompleted": false
+  }
+]
