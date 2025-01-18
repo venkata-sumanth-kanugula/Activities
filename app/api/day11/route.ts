@@ -54,8 +54,8 @@ export async function POST(request: NextRequest) {
         const joinedPath = getJoinedPath();
         await writeFile(joinedPath, JSON.stringify(jsonData, null, 2), "utf-8");
         return NextResponse.json({ message: "Added successfully", success: true })
-    } catch (error) {
-        return NextResponse.json({ message: "Something went wrong!", error: true }, { status: 400 })
+    } catch (error: any) {
+        return NextResponse.json({ message: error.message, error: true }, { status: 400 })
     }
 }
 
