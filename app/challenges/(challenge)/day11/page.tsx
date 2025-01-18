@@ -6,7 +6,6 @@ const TodoViewer = dynamic(() => import('@/components/challenges/day11/todoViewe
 
 const Day11Page = async () => {
     const todosData = await GetTodos();
-    console.log({ todosData }, "😂😂😂😂😂😂")
     return (
         <div>
             <h1 className='text-2xl mb-4 font-semibold text-center'>Todo task using server actions and mutations</h1>

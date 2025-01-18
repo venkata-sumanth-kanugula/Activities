@@ -10,7 +10,6 @@ const getJSONData = async () => {
     try {
         const joinedPath = getJoinedPath();
         const jsonData = readFileSync(joinedPath, "utf-8");
-        console.log({ jsonData }, "😂😂😂😂😂😂")
         return JSON.parse(jsonData) || [];
     } catch (error) {
         return [];
