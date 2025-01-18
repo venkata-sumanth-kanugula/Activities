@@ -17,7 +17,7 @@ const getTodosData = async () => {
   const api_url = `${Base_Url}/api/day10`;
   const response = await fetch(api_url, { cache: "no-store", next: { revalidate: 0 } });
   if (!response.ok) {
-    return { message: "error occuered", api_url }
+    return { message: "error occuered", api_url, response }
   }
   const result = await response.json();
   return { result, api_url };
