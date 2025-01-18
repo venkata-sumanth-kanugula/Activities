@@ -34,7 +34,7 @@ const Day10Page = async () => {
   return (
     <div>
       <h1>Index page = {process.env.NEXT_PUBLIC_BASE_URL}</h1>
-      {/* <p>{JSON.stringify(getData, null, 2)}</p> */}
+      <p>{JSON.stringify(data, null, 2)}</p>
     </div>
   )
 }
