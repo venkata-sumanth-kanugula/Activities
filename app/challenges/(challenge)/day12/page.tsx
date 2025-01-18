@@ -4,7 +4,9 @@ import AddTodoForm from '@/components/challenges/day11/addTodoForm';
 import TodoViewer from '@/components/challenges/day11/todoViewer';
 
 const Day12Page = async () => {
-    const { data: todosData } = await GetTodoPrisma()
+    const response = await GetTodoPrisma();
+    const { data: todosData } = response;
+    console.log({ response }, "😂😂😂😂😂😂😂😂")
     return (
         <div>
             <h1 className='text-2xl mb-4 font-semibold text-center'>Todo task using server actions and mutations</h1>
