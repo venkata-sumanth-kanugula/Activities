@@ -1,14 +1,11 @@
 "use server";
-import { Base_Url } from "@/utils/day10Utils";
+import { Base_Url } from "@/utils/constants";
+import { ICommonResponse } from "@/utils/interfaces";
 import { revalidatePath } from "next/cache";
 
 const api_url = `${Base_Url}/api/day11`
 
-interface ICommonResponse {
-    message: string;
-    success?: boolean;
-    error: boolean
-}
+
 
 export interface ITodoData {
     id?: number | string;

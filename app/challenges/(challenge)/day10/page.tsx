@@ -1,7 +1,7 @@
 "use server";
 import SubHeading from '@/components/subHeading';
 import SyntaxPage from '@/components/syntax';
-import { Base_Url } from '@/utils/day10Utils';
+import { Base_Url } from '@/utils/constants';
 import { GetFileData } from '@/utils/getFileData';
 
 const api_url = `${Base_Url}/api/day10`;

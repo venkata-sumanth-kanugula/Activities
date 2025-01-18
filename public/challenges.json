@@ -329,10 +329,28 @@
     "day": 12,
     "challenge": "Create a form with Server Actions for database interactions.",
     "param": "day12",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "date": "01-13-2025",
+    "summary": [
+      {
+        "title": "Create a Form with Server Actions for Database Interactions using Prisma and MongoDB",
+        "subtitles": [
+          "Introduction to Prisma and MongoDB integration in Next.js",
+          "Leveraging Server Actions for form handling and database mutations",
+          "Streamlining database interactions with Prisma in Next.js App Router"
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Key Takeaways on Using Prisma and MongoDB with Server Actions",
+        "subtitles": [
+          "Simplify database interactions in Next.js with Prisma and MongoDB",
+          "Enhance server-side efficiency using Server Actions for form handling",
+          "Build scalable applications with Prisma ORM in the Next.js App Router"
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 13,
