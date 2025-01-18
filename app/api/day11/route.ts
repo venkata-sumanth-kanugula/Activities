@@ -1,6 +1,7 @@
 import { ITodoData } from "@/app/challenges/(challenge)/day11/lib";
 import { NextRequest, NextResponse } from "next/server";
 import { writeFileSync, readFileSync } from "node:fs";
+import { readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { v4 as uuidv4 } from 'uuid';
 
@@ -9,7 +10,7 @@ const getJoinedPath = () => path.join(process.cwd(), filePath);
 const getJSONData = async () => {
     try {
         const joinedPath = getJoinedPath();
-        const jsonData = readFileSync(joinedPath, "utf-8");
+        const jsonData = await readFile(joinedPath, "utf-8");
         return JSON.parse(jsonData) || [];
     } catch (error) {
         return [];
@@ -51,7 +52,7 @@ export async function POST(request: NextRequest) {
         const todoRecord = { id: await generateUUid(), todo, isCompleted: false }
         jsonData.push(todoRecord);
         const joinedPath = getJoinedPath();
-        writeFileSync(joinedPath, JSON.stringify(jsonData, null, 2), "utf-8");
+        await writeFile(joinedPath, JSON.stringify(jsonData, null, 2), "utf-8");
         return NextResponse.json({ message: "Added successfully", success: true })
     } catch (error) {
         return NextResponse.json({ message: "Something went wrong!", error: true }, { status: 400 })
@@ -66,7 +67,7 @@ export async function PATCH(request: NextRequest) {
         const todoIndex = jsonData.findIndex((each: ITodoData) => each.id === id);
         jsonData[todoIndex].isCompleted = !jsonData[todoIndex].isCompleted;
 
-        writeFileSync(filePath, JSON.stringify(jsonData, null, 2), "utf-8");
+        await writeFile(filePath, JSON.stringify(jsonData, null, 2), "utf-8");
         return NextResponse.json({ message: "Added successfully", success: true });
     } catch (error) {
         return NextResponse.json({ message: "Something went wrong!", error: true }, { status: 400 })
@@ -81,7 +82,7 @@ export async function DELETE(request: NextRequest) {
         const todoIndex = jsonData.findIndex((each: ITodoData) => each.id === id);
         jsonData.splice(todoIndex, 1);
 
-        writeFileSync(filePath, JSON.stringify(jsonData, null, 2), "utf-8");
+        await writeFile(filePath, JSON.stringify(jsonData, null, 2), "utf-8");
         return NextResponse.json({ message: "Added successfully", success: true });
     } catch (error) {
         return NextResponse.json({ message: "Something went wrong!", error: true }, { status: 400 })
