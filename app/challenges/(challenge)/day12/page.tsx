@@ -1,7 +1,9 @@
-import React from 'react'
-import { CreateTodoPrisma, DeleteteTodoPrisma, GetTodoPrisma, UpdateTodoPrisma } from './lib'
 import AddTodoForm from '@/components/challenges/day11/addTodoForm';
 import TodoViewer from '@/components/challenges/day11/todoViewer';
+import { CreateTodoPrisma, DeleteteTodoPrisma, GetTodoPrisma, UpdateTodoPrisma } from './lib';
+import NotePoints from './notePoints';
+
+
 
 const Day12Page = async () => {
     const { data: todosData } = await GetTodoPrisma()
@@ -20,6 +22,7 @@ const Day12Page = async () => {
                     </div>
                 </div>
             </div>
+            <NotePoints />
         </div>
     )
 }
