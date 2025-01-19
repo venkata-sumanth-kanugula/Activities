@@ -356,19 +356,55 @@
     "day": 13,
     "challenge": "Implement SSR and SSG within the App Router.",
     "param": "day13",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
+    "date": "01-14-2025",
+    "summary": [
+      {
+        "title": "Implementing SSR and SSG within the App Router in Next.js",
+        "subtitles": [
+          "Server-Side Rendering (SSR): SSR ensures up-to-date, personalized data by rendering on each request. It is ideal for dynamic and frequently changing content.",
+          "Static Site Generation (SSG): SSG pre-renders pages at build time, offering excellent performance for pages with static or rarely changing data.",
+          "Hybrid Rendering and Layouts: The App Router supports hybrid approaches, allowing SSR and SSG to coexist. Reusable layouts simplify shared UI across SSR and SSG pages."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Conclusion: SSR and SSG in Next.js App Router",
+        "subtitles": [
+          "Efficient Rendering: Combining SSR and SSG enhances both performance and user experience by catering to specific page requirements.",
+          "Versatility with App Router: The App Router simplifies implementing SSR and SSG while supporting reusable layouts for streamlined development.",
+          "Optimized User Experience: Leveraging SSR and SSG strategically ensures fast, personalized, and SEO-friendly web applications."
+        ]
+      }
+    ],
     "isDone": false
   },
   {
     "day": 14,
     "challenge": "Fetch data using the fetch function inside server components.",
     "param": "day14",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "date": "01-15-2025",
+    "summary": [
+      {
+        "title": "Fetch Data Using the fetch Function Inside Server Components",
+        "subtitles": [
+          "Server components in Next.js enable data fetching directly on the server, ensuring improved performance and SEO.",
+          "The fetch function supports caching strategies such as force-cache, no-cache, and no-store to balance data freshness and performance.",
+          "Simplified data handling eliminates the need for client-side hooks like useEffect, reducing code complexity and enhancing maintainability."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Conclusion: Efficient Data Fetching with Server Components",
+        "subtitles": [
+          "Server components streamline data fetching by running directly on the server, reducing client-side overhead.",
+          "Caching strategies like force-cache, no-cache, and no-store provide flexibility to manage performance and data freshness.",
+          "This approach improves SEO and load times by sending pre-rendered HTML to the client, while also simplifying full-stack data fetching."
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 15,
