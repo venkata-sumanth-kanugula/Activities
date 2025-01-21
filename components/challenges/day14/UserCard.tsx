@@ -2,6 +2,24 @@ import { EnvelopeIcon, HomeIcon, MapPinIcon, PhoneIcon } from '@heroicons/react/
 import Image from 'next/image';
 import { FC } from 'react';
 
+
+export const LoaderCards = () => {
+    return (
+        <div className='grid xl:grid-cols-2 lg:grid-cols-2 md:grid-cols-1 sm:grid-cols-1 xs:grid-cols-1 gap-4 mb-6'>
+            {new Array(6).fill("").map((each, index) => (
+                <div key={index} className='w-full flex gap-5 items-center h-36 rounded bg-slate-100 p-5  border'>
+                    <div className='w-44 h-28 bg-slate-300 animate-pulse rounded' />
+                    <div className='flex flex-col gap-2 w-full'>
+                        {new Array(4).fill("").map((each, id) => (
+                            <div key={id} className='w-full h-5 bg-slate-300 rounded animate-pulse' />
+                        ))}
+                    </div>
+                </div>
+            ))}
+        </div>
+    )
+}
+
 const UserCard: FC<{ userData: any }> = ({ userData }) => {
     return (
         <div className='border rounded-xl relative flex gap-5 w-full max-w-full items-center border-slate-400 p-3 shadow-md shadow-slate-400'>
