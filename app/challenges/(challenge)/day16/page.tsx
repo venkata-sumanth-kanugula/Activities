@@ -8,6 +8,12 @@ export const dynamicParams = true
 const Day16Page = async () => {
     const response = await fetch("https://randomuser.me/api/?results=10");
     const { results } = await response.json();
+    const utcDate = new Date();
+
+    const istOffset = 5 * 60 + 30;
+    const istDate = new Date(utcDate.getTime() + istOffset * 60 * 1000);
+    const istResult = istDate.toLocaleString("en-IN", { timeZone: "Asia/Kolkata" });
+    console.log("IST Time:", istResult);
     return (
         <div>
             <h1 className='text-xl text-center mb-4 font-semibold'>Day 16 Page - ISR</h1>
@@ -20,7 +26,7 @@ const Day16Page = async () => {
                 </p>
                 <p className='font-medium text-slate-900 text-lg mt-2'>
                     {"Current Generated Build: "}
-                    <span className='font-bold text-green-600 uppercase' >{new Date().toString()}</span>
+                    <span className='font-bold text-green-600 uppercase' >{istResult}</span>
                 </p>
             </div>
             <div className='grid xl:grid-cols-2 lg:grid-cols-2 md:grid-cols-1 sm:grid-cols-1 xs:grid-cols-1 gap-4 mb-6'>
