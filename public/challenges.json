@@ -410,7 +410,7 @@
     "day": 15,
     "challenge": "Use React Query or SWR for data fetching in client components.",
     "param": "day15",
-    "date": "01-16-2025",
+    "date": "01-16-2025w",
     "summary": [
       {
         "title": "Data Fetching with React Query or SWR in Client Components",
@@ -437,10 +437,28 @@
     "day": 16,
     "challenge": "Learn advanced caching strategies with ISR (Incremental Static Regeneration).",
     "param": "day16",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "date": "01-17-2025",
+    "summary": [
+      {
+        "title": "Learn Advanced Caching Strategies with ISR (Incremental Static Regeneration)",
+        "subtitles": [
+          "Understanding ISR and its Importance",
+          "Implementing ISR in Next.js App Router",
+          "Best Practices for Using ISR Effectively"
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Conclusion: Mastering ISR for Enhanced Performance",
+        "subtitles": [
+          "Combines the performance of static generation with the flexibility of server-side rendering.",
+          "Allows you to refresh stale data without rebuilding the entire application.",
+          "Ideal for scenarios requiring a balance between speed and up-to-date content."
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 17,
