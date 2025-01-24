@@ -35,7 +35,12 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
     const productData = await getProductData(id);
     return {
         title: productData?.title || "not-found",
-        description: productData?.description || "not-found"
+        description: productData?.description || "not-found",
+        openGraph: {
+            title: productData?.title || "not-found",
+            description: productData?.description || "not-found",
+            images: [productData.image]
+        }
     }
 }
 
