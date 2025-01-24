@@ -473,10 +473,28 @@
     "day": 18,
     "challenge": "Fetch data conditionally based on dynamic routes in server components.",
     "param": "day18",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "date": "01-19-2025",
+    "summary": [
+      {
+        "title": "Fetch Data Conditionally Based on Dynamic Routes in Server Components",
+        "subtitles": [
+          "Server components efficiently handle dynamic route-based data fetching by leveraging server-side rendering.",
+          "Data fetching is tied to route parameters, ensuring route-specific content delivery with optimized performance.",
+          "This approach enhances SEO, ensures data freshness, and offloads rendering tasks from the client."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Key Insights on Dynamic Route-Based Data Fetching",
+        "subtitles": [
+          "Dynamic data fetching in server components improves the performance of Next.js applications.",
+          "By fetching data specific to dynamic routes, you can serve tailored content efficiently.",
+          "Server components streamline the integration of routing and data-fetching logic, ensuring a robust and optimized experience."
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 19,
