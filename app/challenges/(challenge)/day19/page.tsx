@@ -6,9 +6,9 @@ const Day19Page = () => {
     return (
         <div>
             <h1 className="font-medium text-xl mb-5">Day 19 Page</h1>
-            <Link href="/challenges/day12">
+            <Link href="/challenges/day12" passHref>
                 <button className="bg-blue-900 text-white font-medium rounded px-3 py-2 flex items-center justify-start gap-2">
-                    <span>Refer Day 12 Page for layouts and nested layouts</span>
+                    <span>Refer Day 12 Page for Revalidate tag using Prisma</span>
                     <ArrowRightIcon className="size-4" />
                 </button>
             </Link>

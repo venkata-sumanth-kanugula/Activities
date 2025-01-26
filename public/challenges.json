@@ -554,10 +554,28 @@
     "day": 21,
     "challenge": "Explore global state management with Context API in App Router.",
     "param": "day21",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "date": "01-22-2025",
+    "summary": [
+      {
+        "title": "Global State Management with Context API in App Router",
+        "subtitles": [
+          "The Context API in Next.js App Router simplifies global state management by providing a way to share data across components without prop drilling.",
+          "Server components can integrate with Context Providers to manage server-side state and pass it to client components.",
+          "Using the App Router, combining the Context API with features like `useContext` enables reactive and efficient state handling for both static and dynamic content."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Utilizing Context API for Effective State Management",
+        "subtitles": [
+          "Context API is a powerful tool for handling global state in the Next.js App Router.",
+          "It reduces the complexity of passing props through multiple layers, making state management more efficient.",
+          "When used in combination with server components, it ensures a seamless state-sharing mechanism across the application."
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 22,
