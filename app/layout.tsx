@@ -16,10 +16,12 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <ReduxProvider>
-        <body>{children}</body>
-      </ReduxProvider>
-      <Toaster />
+      <body>
+        <ReduxProvider>
+          {children}
+        </ReduxProvider>
+        <Toaster />
+      </body>
     </html>
   );
 }
