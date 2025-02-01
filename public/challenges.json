@@ -608,10 +608,28 @@
     "day": 23,
     "challenge": "Implement Redux with server components in the App Router.",
     "param": "day23",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "date": "01-24-2025",
+    "summary": [
+      {
+        "title": "Implement Redux with Server Components in the App Router",
+        "subtitles": [
+          "Server Components in Next.js App Router allow seamless integration of Redux by managing global state and data fetching.",
+          "Redux provides a predictable state container, which can be used for both client-side and server-side state management.",
+          "The integration requires creating a Redux store, providing it using a Provider, and accessing state using hooks like useSelector and useDispatch."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Leverage Redux for Scalable State Management in Server Components",
+        "subtitles": [
+          "Redux offers a robust solution for managing state in Next.js applications, especially when scaling and handling complex data flows.",
+          "The App Router's architecture makes it efficient to integrate Redux for both server and client components, enhancing performance and maintainability.",
+          "By combining Redux with Server Components, developers can streamline data fetching and state synchronization in modern Next.js applications."
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 24,
