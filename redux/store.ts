@@ -1,13 +1,19 @@
-import { configureStore } from "@reduxjs/toolkit";
+import { combineReducers, configureStore } from "@reduxjs/toolkit";
 import UserReducer from "../components/challenges/day23/reducers";
+import { persistReducer, persistStore } from "redux-persist"
+import SessionStorage from "redux-persist/lib/storage/session";
 
-const UserStore = configureStore({
-    reducer: {
-        user_database: UserReducer,
-    }
+const persistConfig = { key: "root", storage: SessionStorage };
+
+const PersistedReducer = persistReducer(persistConfig, combineReducers({ user_database: UserReducer }));
+
+const ReduxStore = configureStore({
+    reducer: PersistedReducer
 })
 
-export default UserStore;
+export type RootState = ReturnType<typeof ReduxStore.getState>;
+export type AppDispatch = typeof ReduxStore.dispatch;
 
-export type RootState = ReturnType<typeof UserStore.getState>;
-export type AppDispatch = typeof UserStore.dispatch;
+export const Persistor = persistStore(ReduxStore)
+
+export default ReduxStore;

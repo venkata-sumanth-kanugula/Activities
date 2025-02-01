@@ -635,19 +635,61 @@
     "day": 24,
     "challenge": "Share state between client and server components.",
     "param": "day24",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "date": "01-25-2025",
+    "summary": [
+      {
+        "title": "Sharing State Between Client and Server Components in Next.js App Router",
+        "subtitles": [
+          "Next.js App Router enables seamless state sharing between server and client components.",
+          "Server components handle initial data fetching, reducing client-side workload.",
+          "Client components can use hooks like useState and useEffect to manage local state while leveraging server-fetched data.",
+          "Techniques like React Context, Zustand, or Redux help maintain state consistency across components.",
+          "Optimized hydration strategies ensure smooth transitions between server-rendered and client-interactive content."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Key Takeaways on Sharing State in Next.js App Router",
+        "subtitles": [
+          "Server components improve performance by fetching data before hydration.",
+          "Client components enhance interactivity by managing user-driven state changes.",
+          "Using global state management libraries ensures efficient state synchronization.",
+          "Strategic data fetching and caching reduce unnecessary re-renders.",
+          "Combining server and client state effectively leads to a balanced Next.js application."
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 25,
     "challenge": "Persist global state across route changes in App Router.",
     "param": "day25",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "date": "01-26-2025",
+    "summary": [
+      {
+        "title": "Persisting Global State Across Routes in Next.js App Router with Redux",
+        "subtitles": [
+          "In Next.js App Router, route changes can lead to the loss of global state managed by Redux.",
+          "To address this, you can employ several strategies.",
+          "Client-side hydration ensures the Redux state is maintained in the browser's memory after initial rendering.",
+          "Server-Side Rendering (SSR) can pass the initial Redux state from the server to the client, optimizing data fetching.",
+          "Persisting state to browser storage allows for rehydration on subsequent page loads.",
+          "Libraries like Redux Persist offer built-in mechanisms for state persistence and rehydration."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Persisting Global State Across Routes in Next.js App Router with Redux",
+        "subtitles": [
+          "By implementing a combination of these strategies, you can effectively persist global state across route changes in your Next.js App Router application.",
+          "This ensures a seamless user experience and optimizes data fetching."
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 26,

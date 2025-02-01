@@ -1,5 +1,6 @@
 
 import { createSlice } from "@reduxjs/toolkit";
+import { REHYDRATE } from "redux-persist";
 import { v4 as uuidv4 } from 'uuid';
 
 export interface IUserDatabase {
@@ -43,7 +44,14 @@ const userSlices = createSlice({
             state.user_database[index] = action.payload;
             return state;
         }
-    }
+    },
+    extraReducers(builder) {
+        builder.addCase(REHYDRATE, (state) => {
+            if (state?.user_database) {
+                return state;
+            } else return initialState;
+        })
+    },
 })
 
 export const { createRecord, deleteRecord, updateReord } = userSlices.actions;
