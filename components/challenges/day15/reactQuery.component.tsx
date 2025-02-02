@@ -2,22 +2,36 @@
 import { useQuery } from '@tanstack/react-query';
 import QueryProvider from './queryProvider';
 import UserCard, { LoaderCards } from '../day14/UserCard';
+import { useEffect, useState } from 'react';
 
-const GetResults = async () => {
-    const response = await fetch("https://randomuser.me/api/?results=10", { cache: "no-store" });
+const GetResults = async (signal: any) => {
+    const response = await fetch("https://randomuser.me/api/?results=10", { cache: "no-store", signal });
     const { results } = await response.json();
     if (response.ok) return results;
     else return [];
 }
 
 const QueryComponent = () => {
+    const [abortController, setAbortController] = useState<AbortController | null>(null)
     const { data, isLoading } = useQuery({
         queryKey: ["results"],
-        queryFn: GetResults,
+        queryFn: async () => {
+            if (abortController) abortController.abort();
+            const controller = new AbortController();
+            setAbortController(controller);
+            return GetResults(controller.signal)
+        },
         refetchOnWindowFocus: false,
         refetchOnMount: false,
         refetchOnReconnect: true,
     })
+
+    useEffect(() => {
+        return () => {
+            abortController?.abort();
+            setAbortController(null);
+        }
+    }, [])
     return (
         <div>
             <h1 className='text-xl font-semibold text-center mb-5'>Data Fetching using React query hook</h1>

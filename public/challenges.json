@@ -695,10 +695,28 @@
     "day": 26,
     "challenge": "Handle race conditions in state updates using concurrency.",
     "param": "day26",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "date": "01-27-2025",
+    "summary": [
+      {
+        "title": "Handling Race Conditions in State Updates Using Concurrency",
+        "subtitles": [
+          "Race conditions occur when multiple asynchronous operations try to update the state concurrently, leading to inconsistent or unintended results.",
+          "Next.js App Router can mitigate race conditions using techniques like optimistic updates, abort controllers, and state synchronization with React state management libraries.",
+          "Using tools like React Query, Zustand, or Redux Toolkit with middleware can help manage concurrent state updates safely."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Conclusion",
+        "subtitles": [
+          "Handling race conditions effectively ensures a smooth user experience and prevents inconsistent state updates in Next.js applications.",
+          "Using strategies like optimistic updates, abort controllers, and controlled state synchronization minimizes the risk of concurrency issues.",
+          "Choosing the right state management approach, whether React Query, Redux, or Zustand, depends on the complexity of the application's data flow."
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 27,
@@ -713,10 +731,32 @@
     "day": 28,
     "challenge": "Use the useReducer hook for complex local state in components.",
     "param": "day28",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "date": "01-29-2025",
+    "summary": [
+      {
+        "title": "Using useReducer for Complex Local State in Components",
+        "subtitles": [
+          "The `useReducer` hook is useful for managing complex state logic within a component, particularly when state transitions depend on previous state values.",
+          "It works as an alternative to `useState`, providing a more structured way to handle multiple state updates via a reducer function.",
+          "The reducer function takes the current state and an action, then returns the new state based on the action type.",
+          "Useful for managing state in deeply nested components or when multiple state variables need to be updated based on user interactions.",
+          "Helps in keeping state logic centralized, making components more predictable and easier to debug."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Conclusion on Using useReducer for Complex State Management",
+        "subtitles": [
+          "The `useReducer` hook enhances maintainability by organizing state logic in a single function.",
+          "It provides better control over state updates in complex scenarios like forms, UI state, and asynchronous actions.",
+          "Reduces unnecessary re-renders compared to multiple `useState` calls, improving performance.",
+          "Ideal for managing state in applications that require multiple, interconnected state changes.",
+          "Using `useReducer` with `useContext` enables global state management without external libraries like Redux or Zustand."
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 29,
@@ -749,10 +789,33 @@
     "day": 32,
     "challenge": "Use Prisma for database ORM with the App Router.",
     "param": "day32",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "date": "02-02-2025",
+    "summary": [
+      {
+        "title": "Using Prisma for Database ORM with the App Router in Next.js (MongoDB)",
+        "subtitles": [
+          "Prisma is an Object-Relational Mapping (ORM) tool that simplifies database interactions.",
+          "It provides type safety, migrations, and a powerful query engine for MongoDB.",
+          "In the App Router of Next.js, Prisma can be used within Server Components or API Routes.",
+          "Prisma Client is generated using the `npx prisma generate` command after defining the schema.",
+          "Prisma supports data validation, relationships, and efficient querying with MongoDB.",
+          "Environment variables are required to configure the MongoDB connection in `.env` file."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Conclusion",
+        "subtitles": [
+          "Prisma with MongoDB enhances database management in Next.js App Router.",
+          "It simplifies schema definitions and CRUD operations with a type-safe API.",
+          "Prisma works best in server-side logic and should not be used in Client Components.",
+          "Using Prisma in API Routes or Server Actions ensures efficient and secure data handling.",
+          "Prisma's tooling, like migrations and introspection, makes database workflows seamless."
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 33,

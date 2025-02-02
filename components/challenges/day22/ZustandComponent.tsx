@@ -23,7 +23,7 @@ export const InputComp = ({ value }: { value: any }) => {
             className='flex text-center border rounded-xl  w-48 max-w-full px-4 py-2 text-2xl'
             id="count" name='count'
             placeholder={"Enter number"}
-            defaultValue={value} readOnly />
+            value={value} readOnly />
     )
 }
 
