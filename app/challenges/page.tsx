@@ -30,21 +30,21 @@ const ChallengePage = () => {
               <Link
                 href={
                   each?.searchParams &&
-                  !!Object.keys(each?.searchParams)?.length
+                    !!Object.keys(each?.searchParams)?.length
                     ? `/challenges/${each.param}?${getSearchParams(
-                        each?.searchParams
-                      )}`
+                      each?.searchParams
+                    )}`
                     : `/challenges/${each.param}`
                 }
                 key={index}
                 className={`bg-secondary_green border-primary_green text-primary_green cursor-pointer rounded border px-4 py-1.5 text-lg font-medium`}
-              >{`Day ${index + 1}`}</Link>
+              >{`Challenge ${index + 1}`}</Link>
             ) : (
               <span
                 key={index}
                 className="border-slate-400 bg-slate-200 cursor-not-allowed text-slate-400 rounded border px-4 py-1.5 text-lg font-medium"
               >
-                {`Day ${index + 1}`}
+                {`Challenge ${index + 1}`}
               </span>
             )
           )}
