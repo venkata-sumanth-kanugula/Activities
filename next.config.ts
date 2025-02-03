@@ -8,6 +8,7 @@ const nextConfig: NextConfig = {
     remotePatterns: [
       { protocol: "https", hostname: "randomuser.me" },
       { protocol: "https", hostname: "fakestoreapi.com" },
+      { protocol: "https", hostname: "picsum.photos" },
     ]
   }
   /* config options here */
