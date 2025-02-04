@@ -6,14 +6,14 @@ export async function middleware(request: NextRequest) {
   let response = NextResponse.next();
   response.headers.set("Access-Control-Allow-Origin", "*")
 
-  if (pathName.includes("/challenges/day9")) {
+  if (pathName.includes("/challenges/challenge9")) {
     const userTypesArray = UserTypesData.map((each) => each.type);
 
     let userType = request.nextUrl.pathname.split("/").pop();
     const userTypeData = UserTypesData.find((u) => u.type === userType);
 
 
-    if (pathName === "/challenges/day9") {
+    if (pathName === "/challenges/challenge9") {
       return NextResponse.next();
     }
 
@@ -22,7 +22,7 @@ export async function middleware(request: NextRequest) {
 
     if (isNotAllowedRoute || isUserDisabled) {
       return NextResponse.redirect(
-        new URL("/challenges/day9/not-allowed", request.nextUrl)
+        new URL("/challenges/challenge9/not-allowed", request.nextUrl)
       );
     }
   }
@@ -31,5 +31,5 @@ export async function middleware(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ["/challenges/day9/:path*", "/api/:path*"],
+  matcher: ["/challenges/challenge9/:path*", "/api/:path*"],
 };

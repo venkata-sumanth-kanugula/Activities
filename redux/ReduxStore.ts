@@ -1,5 +1,5 @@
 import { combineReducers, configureStore } from "@reduxjs/toolkit";
-import UserReducer from "../components/challenges/day23/reducers";
+import UserReducer from "../components/challenges/challenge23/reducers";
 import { persistReducer, persistStore } from "redux-persist";
 import { FLUSH, PAUSE, PERSIST, PURGE, REGISTER, REHYDRATE } from "redux-persist/es/constants"
 import SessionStorage from "redux-persist/lib/storage/session";

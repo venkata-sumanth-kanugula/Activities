@@ -18,7 +18,7 @@ const TopicViewer: FC<{ topic: string[] }> = ({ topic }) => {
             {new Date(challengeData?.date).toDateString()}
           </p>
           <h1 className="font-bold text-3xl text-center ">
-            {`Day${challengeData?.day} - ${challengeData?.challenge}`}
+            {`Challenge${challengeData?.day} - ${challengeData?.challenge}`}
           </h1>
         </div>
       )}
@@ -35,9 +35,8 @@ const TopicViewer: FC<{ topic: string[] }> = ({ topic }) => {
                 (task: any, taskid: number, arr: any) => (
                   <li
                     key={taskid}
-                    className={`${
-                      taskid + 1 !== arr.length ? "mb-2" : "mb-0"
-                    } `}
+                    className={`${taskid + 1 !== arr.length ? "mb-2" : "mb-0"
+                      } `}
                   >
                     <h3 className="font-medium text-xl">{`${task?.title}`}</h3>
                     <ul className="py-1 list-disc pl-10">
@@ -72,9 +71,8 @@ const TopicViewer: FC<{ topic: string[] }> = ({ topic }) => {
                 (task: any, taskid: number, arr: any) => (
                   <li
                     key={taskid}
-                    className={`${
-                      taskid + 1 !== arr.length ? "mb-2" : "mb-0"
-                    } `}
+                    className={`${taskid + 1 !== arr.length ? "mb-2" : "mb-0"
+                      } `}
                   >
                     <h3 className="font-medium text-xl">{`${task?.title}`}</h3>
                     <ul className="py-1 list-disc pl-10">

@@ -3,8 +3,8 @@ import { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "100 days of coding challenges",
-  description: "100 days of coding challenges in advanced Next.Js",
+  title: "100 coding challenges",
+  description: "100 coding challenges in advanced Next.Js",
 };
 
 const ChallengePage = () => {
