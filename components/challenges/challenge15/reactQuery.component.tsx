@@ -4,14 +4,14 @@ import QueryProvider from './queryProvider';
 import UserCard, { LoaderCards } from '../challenge13/UserCard';
 import { useEffect, useState } from 'react';
 
-const GetResults = async (signal: any) => {
-    const response = await fetch("https://randomuser.me/api/?results=10", { cache: "no-store", signal });
+const GetResults = async (total: number, signal: any) => {
+    const response = await fetch(`https://randomuser.me/api/?results=${total}`, { cache: "no-store", signal });
     const { results } = await response.json();
     if (response.ok) return results;
     else return [];
 }
 
-const QueryComponent = () => {
+const QueryComponent = ({ totalRecords }: { totalRecords?: number }) => {
     const [abortController, setAbortController] = useState<AbortController | null>(null)
     const { data, isLoading } = useQuery({
         queryKey: ["results"],
@@ -19,7 +19,7 @@ const QueryComponent = () => {
             if (abortController) abortController.abort();
             const controller = new AbortController();
             setAbortController(controller);
-            return GetResults(controller.signal)
+            return GetResults(totalRecords || 10, controller.signal)
         },
         refetchOnWindowFocus: false,
         refetchOnMount: false,
@@ -45,10 +45,10 @@ const QueryComponent = () => {
     )
 }
 
-const ReactQueryComponent = () => {
+const ReactQueryComponent = ({ totalRecords }: { totalRecords?: number }) => {
     return (
-        <QueryProvider>
-            <QueryComponent />
+        <QueryProvider >
+            <QueryComponent totalRecords={totalRecords} />
         </QueryProvider>
     )
 }
