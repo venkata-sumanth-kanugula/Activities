@@ -1046,10 +1046,28 @@
     "day": 45,
     "challenge": "Optimize font loading with next/font.",
     "param": "challenge45",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "date": "02-06-2025",
+    "summary": [
+      {
+        "title": "Optimizing Font Loading with next/font in Next.js",
+        "subtitles": [
+          "The next/font module in Next.js enables efficient font loading with built-in performance optimizations.",
+          "It supports both Google Fonts and local fonts while reducing render-blocking issues.",
+          "Using next/font improves page speed by enabling automatic font subsetting and preloading."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Conclusion on Optimizing Font Loading with next/font",
+        "subtitles": [
+          "Using next/font ensures faster page loads by optimizing how fonts are loaded and rendered.",
+          "It eliminates the need for external CSS font imports, reducing additional network requests.",
+          "Implementing next/font in a Next.js project improves performance, user experience, and SEO rankings."
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 46,
