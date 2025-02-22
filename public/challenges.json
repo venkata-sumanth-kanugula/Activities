@@ -1073,19 +1073,55 @@
     "day": 46,
     "challenge": "Add dynamic imports to reduce initial bundle size.",
     "param": "challenge46",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "date": "02-07-2025",
+    "summary": [
+      {
+        "title": "Optimizing Bundle Size with Dynamic Imports and Code Splitting in Next.js",
+        "subtitles": [
+          "Dynamic imports in Next.js enable code splitting, ensuring that only necessary JavaScript is loaded initially.",
+          "By reducing the initial bundle size, dynamic imports help improve page load speed and overall performance.",
+          "With Next.js's dynamic() function, components are only loaded when they are actually needed, enhancing efficiency and user experience."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Conclusion on Using Dynamic Imports for Code Splitting and Performance Optimization",
+        "subtitles": [
+          "Dynamic imports effectively reduce the initial bundle size by splitting code and loading components on demand.",
+          "This technique improves Core Web Vitals, especially Largest Contentful Paint (LCP) and First Input Delay (FID), by prioritizing essential content.",
+          "By ensuring that components are only imported when used, Next.js applications achieve a balance between performance and functionality, leading to a seamless user experience."
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 47,
     "challenge": "Implement request deduplication in server components.",
     "param": "challenge47",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "date": "02-07-2025",
+    "summary": [
+      {
+        "title": "Implementing Request Deduplication in Next.js Server Components",
+        "subtitles": [
+          "Request deduplication prevents multiple identical requests from being executed, optimizing server performance and reducing redundant data fetching.",
+          "In Next.js, deduplication can be achieved by leveraging caching mechanisms, memoization, or shared request handling within server components.",
+          "This approach improves efficiency, reduces load on APIs and databases, and enhances the scalability of Next.js applications."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Conclusion on Request Deduplication in Server Components",
+        "subtitles": [
+          "Implementing request deduplication minimizes redundant API calls, leading to faster response times and improved resource utilization.",
+          "By efficiently handling repeated requests, Next.js applications can enhance performance and provide a more seamless user experience.",
+          "Using caching, memoization, and shared execution strategies ensures scalable and optimized server-side rendering in modern web applications."
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 48,
