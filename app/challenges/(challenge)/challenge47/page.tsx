@@ -16,7 +16,7 @@ async function Challenge47Page() {
     const joke = await RandomJokeGenerator();
     const fileData = GetFileData("/app/challenges/(challenge)/challenge47/page.tsx")
     return (
-        <>
+        <div>
             <div className='space-y-5 text-center flex flex-col justify-center items-center'>
                 <h1 className='text-2xl font-bold'>{"Random Joke😂"}</h1>
                 <div className='bg-yellow-100 px-8 py-4 rounded space-y-2 text-left'>
@@ -30,8 +30,8 @@ async function Challenge47Page() {
                     <button type='submit' className='bg-secondary_green text-primary_green px-4 py-3 text-lg font-semibold rounded scale-100 active:scale-90 transition-all duration-500'>Generate random joke</button>
                 </form>
             </div>
-            <SyntaxPage fileData={fileData} syntaxTitle={"/app/challenges/(challenge)/challenge47/page.tsx"} isCopyData />
-        </>
+            <SyntaxPage fileData={fileData} syntaxTitle={"/challenges/challenge47/page.tsx"} isCopyData />
+        </div>
     )
 }
 
