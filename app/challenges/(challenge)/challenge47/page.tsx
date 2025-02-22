@@ -30,7 +30,7 @@ async function Challenge47Page() {
                     <button type='submit' className='bg-secondary_green text-primary_green px-4 py-3 text-lg font-semibold rounded scale-100 active:scale-90 transition-all duration-500'>Generate random joke</button>
                 </form>
             </div>
-            <SyntaxPage fileData={fileData} />
+            <SyntaxPage fileData={fileData} syntaxTitle={"/app/challenges/(challenge)/challenge47/page.tsx"} isCopyData />
         </>
     )
 }
