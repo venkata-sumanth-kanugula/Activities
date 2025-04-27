@@ -100,7 +100,7 @@ const TowersOfHanoi = () => {
 
     return (
         <div className="bg-[#181816] text-white w-screen h-screen ">
-            <div className="w-full h-full flex-col items-center justify-center py-12 hidden xl:flex">
+            <div className="w-full h-full flex-col items-center justify-center py-12 hidden lg:flex xl:flex">
                 <h1 className="text-center font-extrabold header-title animate-gradient_x tracking-widest">Tower Of Hanoi</h1>
                 <div className="w-[50vw] h-[70vh] bg-slate-950 rounded-xl p-10 shadow-lg shadow-slate-600 border border-slate-600 relative">
                     {isStartGame && <div className="absolute left-0 top-0 bg-blue-200 rounded-tl-xl px-2 py-1">
@@ -199,7 +199,7 @@ const TowersOfHanoi = () => {
             `}</style>
             </div>
 
-            <div className="w-full h-full flex flex-col items-center justify-center xl:hidden px-8">
+            <div className="w-full h-full flex flex-col items-center justify-center lg:hidden xl:hidden px-8">
                 <p className="text-center text-lg text-gray-300 font-medium">
                     For the best experience, Please use a <span className="font-semibold text-cyan-600">desktop browser</span> to enjoy the legendary game, <span className="font-bold text-yellow-400">Tower of Hanoi</span>.
                 </p>
