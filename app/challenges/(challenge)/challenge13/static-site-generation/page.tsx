@@ -1,9 +1,18 @@
 import UserCard from '@/components/challenges/challenge13/UserCard';
 import { GoBackButton } from '@/components/StyledComponents';
 
+const GetResults = async () => {
+    const response = await fetch("https://randomuser.me/api/?results=10", { cache: "no-store" });
+    if (response.ok) {
+        const { results } = await response.json();
+        return results;
+
+    }
+    else return [];
+}
+
 const StaticSiteGeneration = async () => {
-    const response = await fetch("https://randomuser.me/api/?results=10", { cache: "force-cache" });
-    const { results } = await response.json();
+    const results = await GetResults();
     return (
         <div>
             <h1 className='text-xl text-center mb-4 font-semibold'>Static Site Generated Page</h1>

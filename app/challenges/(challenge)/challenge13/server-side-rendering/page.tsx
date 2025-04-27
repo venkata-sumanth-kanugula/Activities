@@ -1,9 +1,19 @@
 import UserCard from '@/components/challenges/challenge13/UserCard';
 import { GoBackButton } from '@/components/StyledComponents';
 
-const ServerSideRendering = async () => {
+const GetResults = async () => {
     const response = await fetch("https://randomuser.me/api/?results=10", { cache: "no-store" });
-    const { results } = await response.json();
+    if (response.ok) {
+        const { results } = await response.json();
+        return results;
+
+    }
+    else return [];
+}
+
+const ServerSideRendering = async () => {
+    const results = await GetResults()
+
     return (
         <div>
             <h1 className='text-xl text-center mb-4 font-semibold'>Server Side Rendered Page</h1>

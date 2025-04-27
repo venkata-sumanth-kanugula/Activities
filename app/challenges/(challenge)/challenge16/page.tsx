@@ -3,11 +3,20 @@ import { GoBackButton } from '@/components/StyledComponents';
 
 export const revalidate = 300
 
-export const dynamicParams = true
+export const dynamicParams = true;
+
+const GetResults = async () => {
+    const response = await fetch("https://randomuser.me/api/?results=10");
+    if (response.ok) {
+        const { results } = await response.json();
+        return results;
+    }
+    else return [];
+}
+
 
 const challenge16Page = async () => {
-    const response = await fetch("https://randomuser.me/api/?results=10");
-    const { results } = await response.json();
+    const results = await GetResults()
     const utcDate = new Date();
 
     const istOffset = 5 * 60 + 30;
