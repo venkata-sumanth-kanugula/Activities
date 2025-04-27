@@ -2,7 +2,7 @@
   {
     "day": 1,
     "challenge": "Set up a Next.js project using the App Router and understand the folder structure.",
-    "param": "day1",
+    "param": "challenge1",
     "date": "01-02-2025",
     "isDone": true,
     "summary": [
@@ -38,7 +38,7 @@
   {
     "day": 2,
     "challenge": "Learn how to define layouts in the App Router for nested routing.",
-    "param": "day2",
+    "param": "challenge2",
     "date": "01-03-2025",
     "summary": [
       {
@@ -65,7 +65,7 @@
   {
     "day": 3,
     "challenge": "Create dynamic routes using [param] with the App Router.",
-    "param": "day3",
+    "param": "challenge3",
     "date": "01-04-2025",
     "summary": [
       {
@@ -92,7 +92,7 @@
   {
     "day": 4,
     "challenge": "Implement loading and error UI using loading.js and error.js.",
-    "param": "day4",
+    "param": "challenge4",
     "date": "01-05-2025",
     "summary": [
       {
@@ -119,7 +119,7 @@
   {
     "day": 5,
     "challenge": "Understand server and client components. Refactor a page with both.",
-    "param": "day5",
+    "param": "challenge5",
     "date": "01-06-2025",
     "summary": [
       {
@@ -162,7 +162,7 @@
   {
     "day": 6,
     "challenge": "Build a page with nested dynamic layouts.",
-    "param": "day6",
+    "param": "challenge6",
     "date": "01-07-2025",
     "summary": [
       {
@@ -189,7 +189,7 @@
   {
     "day": 7,
     "challenge": "Use the useSearchParams hook for query parameters in App Router.",
-    "param": "day7",
+    "param": "challenge7",
     "searchParams": {
       "challenge": "Use the useSearchParams hook for query parameters in App Router.",
       "day": 7
@@ -220,7 +220,7 @@
   {
     "day": 8,
     "challenge": "Optimize layouts with shared states across nested pages.",
-    "param": "day8",
+    "param": "challenge8",
     "date": "01-09-2025",
     "summary": [
       {
@@ -247,7 +247,7 @@
   {
     "day": 9,
     "challenge": "Implement middleware for conditional route protection in the App Router.",
-    "param": "day9",
+    "param": "challenge9",
     "date": "01-10-2025",
     "summary": [
       {
@@ -274,7 +274,7 @@
   {
     "day": 10,
     "challenge": "Explore API routes in the App Router (route.js files).",
-    "param": "day10",
+    "param": "challenge10",
     "date": "01-11-2025",
     "summary": [
       {
@@ -301,7 +301,7 @@
   {
     "day": 11,
     "challenge": "Learn Server Actions for direct server-side data mutations.",
-    "param": "day11",
+    "param": "challenge11",
     "date": "01-12-2025",
     "summary": [
       {
@@ -328,7 +328,7 @@
   {
     "day": 12,
     "challenge": "Create a form with Server Actions for database interactions.",
-    "param": "day12",
+    "param": "challenge12",
     "date": "01-13-2025",
     "summary": [
       {
@@ -355,43 +355,115 @@
   {
     "day": 13,
     "challenge": "Implement SSR and SSG within the App Router.",
-    "param": "day13",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "param": "challenge13",
+    "date": "01-14-2025",
+    "summary": [
+      {
+        "title": "Implementing SSR and SSG within the App Router in Next.js",
+        "subtitles": [
+          "Server-Side Rendering (SSR): SSR ensures up-to-date, personalized data by rendering on each request. It is ideal for dynamic and frequently changing content.",
+          "Static Site Generation (SSG): SSG pre-renders pages at build time, offering excellent performance for pages with static or rarely changing data.",
+          "Hybrid Rendering and Layouts: The App Router supports hybrid approaches, allowing SSR and SSG to coexist. Reusable layouts simplify shared UI across SSR and SSG pages."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Conclusion: SSR and SSG in Next.js App Router",
+        "subtitles": [
+          "Efficient Rendering: Combining SSR and SSG enhances both performance and user experience by catering to specific page requirements.",
+          "Versatility with App Router: The App Router simplifies implementing SSR and SSG while supporting reusable layouts for streamlined development.",
+          "Optimized User Experience: Leveraging SSR and SSG strategically ensures fast, personalized, and SEO-friendly web applications."
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 14,
     "challenge": "Fetch data using the fetch function inside server components.",
-    "param": "day14",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "param": "challenge14",
+    "date": "01-15-2025",
+    "summary": [
+      {
+        "title": "Fetch Data Using the fetch Function Inside Server Components",
+        "subtitles": [
+          "Server components in Next.js enable data fetching directly on the server, ensuring improved performance and SEO.",
+          "The fetch function supports caching strategies such as force-cache, no-cache, and no-store to balance data freshness and performance.",
+          "Simplified data handling eliminates the need for client-side hooks like useEffect, reducing code complexity and enhancing maintainability."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Conclusion: Efficient Data Fetching with Server Components",
+        "subtitles": [
+          "Server components streamline data fetching by running directly on the server, reducing client-side overhead.",
+          "Caching strategies like force-cache, no-cache, and no-store provide flexibility to manage performance and data freshness.",
+          "This approach improves SEO and load times by sending pre-rendered HTML to the client, while also simplifying full-stack data fetching."
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 15,
     "challenge": "Use React Query or SWR for data fetching in client components.",
-    "param": "day15",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "param": "challenge15",
+    "date": "01-16-2025w",
+    "summary": [
+      {
+        "title": "Data Fetching with React Query or SWR in Client Components",
+        "subtitles": [
+          "React Query and SWR are popular libraries for client-side data fetching.",
+          "Both libraries provide features like caching, revalidation, and background updates.",
+          "They integrate seamlessly with the Next.js App Router for client components."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Leverage React Query or SWR for Efficient Data Fetching",
+        "subtitles": [
+          "React Query and SWR simplify client-side data fetching with powerful features.",
+          "These libraries enhance user experience by reducing network requests through caching.",
+          "Their declarative approach integrates well with Next.js and promotes maintainable code."
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 16,
     "challenge": "Learn advanced caching strategies with ISR (Incremental Static Regeneration).",
-    "param": "day16",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "param": "challenge16",
+    "date": "01-17-2025",
+    "summary": [
+      {
+        "title": "Learn Advanced Caching Strategies with ISR (Incremental Static Regeneration)",
+        "subtitles": [
+          "Understanding ISR and its Importance",
+          "Implementing ISR in Next.js App Router",
+          "Best Practices for Using ISR Effectively"
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Conclusion: Mastering ISR for Enhanced Performance",
+        "subtitles": [
+          "Combines the performance of static generation with the flexibility of server-side rendering.",
+          "Allows you to refresh stale data without rebuilding the entire application.",
+          "Ideal for scenarios requiring a balance between speed and up-to-date content."
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 17,
     "challenge": "Create a real-time app using WebSockets in server components.",
-    "param": "day17",
+    "param": "challenge17",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -400,88 +472,256 @@
   {
     "day": 18,
     "challenge": "Fetch data conditionally based on dynamic routes in server components.",
-    "param": "day18",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "param": "challenge18",
+    "date": "01-19-2025",
+    "summary": [
+      {
+        "title": "Fetch Data Conditionally Based on Dynamic Routes in Server Components",
+        "subtitles": [
+          "Server components efficiently handle dynamic route-based data fetching by leveraging server-side rendering.",
+          "Data fetching is tied to route parameters, ensuring route-specific content delivery with optimized performance.",
+          "This approach enhances SEO, ensures data freshness, and offloads rendering tasks from the client."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Key Insights on Dynamic Route-Based Data Fetching",
+        "subtitles": [
+          "Dynamic data fetching in server components improves the performance of Next.js applications.",
+          "By fetching data specific to dynamic routes, you can serve tailored content efficiently.",
+          "Server components streamline the integration of routing and data-fetching logic, ensuring a robust and optimized experience."
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 19,
     "challenge": "Use the revalidate tag in the App Router for dynamic content updates.",
-    "param": "day19",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "param": "challenge19",
+    "date": "01-20-2025",
+    "summary": [
+      {
+        "title": "Using the `revalidate` Tag in the App Router for Dynamic Content Updates",
+        "subtitles": [
+          "The `revalidate` tag in Next.js allows for dynamic content updates by specifying a revalidation interval.",
+          "It enables the hybrid approach of combining static and server-rendered content for efficient performance.",
+          "Revalidation ensures that dynamic data remains fresh while reducing the load on servers through caching."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Empowering Content Freshness with the `revalidate` Tag",
+        "subtitles": [
+          "The `revalidate` tag offers a robust way to maintain a balance between performance and data accuracy.",
+          "Dynamic content can be efficiently updated without full server-side rendering on every request.",
+          "It is a valuable tool for apps requiring periodic updates, like news feeds or dashboards."
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 20,
     "challenge": "Debug data fetching with the App Router using logging tools.",
-    "param": "day20",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "param": "challenge20",
+    "date": "01-21-2025",
+    "summary": [
+      {
+        "title": "Debugging Data Fetching with the App Router Using Logging Tools",
+        "subtitles": [
+          "Debugging in the App Router involves leveraging tools to trace and log server-side and client-side data fetching processes.",
+          "Logging tools like `console.log`, custom middleware, or external libraries such as `winston` and `pino` can help capture data flow.",
+          "Insights gained from logs assist in diagnosing issues like incorrect API responses, invalid fetch requests, or caching problems."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Effective Debugging Strategies for App Router Data Fetching",
+        "subtitles": [
+          "Logging tools provide invaluable insights into the data fetching lifecycle, aiding in identifying and resolving bugs.",
+          "Structured logging ensures traceability, especially in server-heavy environments.",
+          "A well-implemented debugging process enhances data accuracy, application performance, and developer efficiency."
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 21,
     "challenge": "Explore global state management with Context API in App Router.",
-    "param": "day21",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "param": "challenge21",
+    "date": "01-22-2025",
+    "summary": [
+      {
+        "title": "Global State Management with Context API in App Router",
+        "subtitles": [
+          "The Context API in Next.js App Router simplifies global state management by providing a way to share data across components without prop drilling.",
+          "Server components can integrate with Context Providers to manage server-side state and pass it to client components.",
+          "Using the App Router, combining the Context API with features like `useContext` enables reactive and efficient state handling for both static and dynamic content."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Utilizing Context API for Effective State Management",
+        "subtitles": [
+          "Context API is a powerful tool for handling global state in the Next.js App Router.",
+          "It reduces the complexity of passing props through multiple layers, making state management more efficient.",
+          "When used in combination with server components, it ensures a seamless state-sharing mechanism across the application."
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 22,
     "challenge": "Use Zustand for lightweight state management.",
-    "param": "day22",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "param": "challenge22",
+    "date": "01-23-2025",
+    "summary": [
+      {
+        "title": "Using Zustand for Lightweight State Management in App Router",
+        "subtitles": [
+          "Zustand is a small, fast, and scalable state management library, ideal for managing state in Next.js App Router.",
+          "It provides a simple API with a minimal learning curve, allowing you to create stores and manage global state without boilerplate code.",
+          "Zustand works seamlessly with server and client components, enabling efficient state handling for dynamic and reactive applications."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Adopting Zustand for Efficient State Management",
+        "subtitles": [
+          "Zustand offers a lightweight and flexible solution for state management in Next.js App Router applications.",
+          "Its simplicity and compatibility with both server and client components make it a go-to choice for developers seeking performance and scalability.",
+          "By using Zustand, developers can achieve streamlined state handling without sacrificing maintainability or speed."
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 23,
     "challenge": "Implement Redux with server components in the App Router.",
-    "param": "day23",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "param": "challenge23",
+    "date": "01-24-2025",
+    "summary": [
+      {
+        "title": "Implement Redux with Server Components in the App Router",
+        "subtitles": [
+          "Server Components in Next.js App Router allow seamless integration of Redux by managing global state and data fetching.",
+          "Redux provides a predictable state container, which can be used for both client-side and server-side state management.",
+          "The integration requires creating a Redux store, providing it using a Provider, and accessing state using hooks like useSelector and useDispatch."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Leverage Redux for Scalable State Management in Server Components",
+        "subtitles": [
+          "Redux offers a robust solution for managing state in Next.js applications, especially when scaling and handling complex data flows.",
+          "The App Router's architecture makes it efficient to integrate Redux for both server and client components, enhancing performance and maintainability.",
+          "By combining Redux with Server Components, developers can streamline data fetching and state synchronization in modern Next.js applications."
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 24,
     "challenge": "Share state between client and server components.",
-    "param": "day24",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "param": "challenge24",
+    "date": "01-25-2025",
+    "summary": [
+      {
+        "title": "Sharing State Between Client and Server Components in Next.js App Router",
+        "subtitles": [
+          "Next.js App Router enables seamless state sharing between server and client components.",
+          "Server components handle initial data fetching, reducing client-side workload.",
+          "Client components can use hooks like useState and useEffect to manage local state while leveraging server-fetched data.",
+          "Techniques like React Context, Zustand, or Redux help maintain state consistency across components.",
+          "Optimized hydration strategies ensure smooth transitions between server-rendered and client-interactive content."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Key Takeaways on Sharing State in Next.js App Router",
+        "subtitles": [
+          "Server components improve performance by fetching data before hydration.",
+          "Client components enhance interactivity by managing user-driven state changes.",
+          "Using global state management libraries ensures efficient state synchronization.",
+          "Strategic data fetching and caching reduce unnecessary re-renders.",
+          "Combining server and client state effectively leads to a balanced Next.js application."
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 25,
     "challenge": "Persist global state across route changes in App Router.",
-    "param": "day25",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "param": "challenge25",
+    "date": "01-26-2025",
+    "summary": [
+      {
+        "title": "Persisting Global State Across Routes in Next.js App Router with Redux",
+        "subtitles": [
+          "In Next.js App Router, route changes can lead to the loss of global state managed by Redux.",
+          "To address this, you can employ several strategies.",
+          "Client-side hydration ensures the Redux state is maintained in the browser's memory after initial rendering.",
+          "Server-Side Rendering (SSR) can pass the initial Redux state from the server to the client, optimizing data fetching.",
+          "Persisting state to browser storage allows for rehydration on subsequent page loads.",
+          "Libraries like Redux Persist offer built-in mechanisms for state persistence and rehydration."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Persisting Global State Across Routes in Next.js App Router with Redux",
+        "subtitles": [
+          "By implementing a combination of these strategies, you can effectively persist global state across route changes in your Next.js App Router application.",
+          "This ensures a seamless user experience and optimizes data fetching."
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 26,
     "challenge": "Handle race conditions in state updates using concurrency.",
-    "param": "day26",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "param": "challenge26",
+    "date": "01-27-2025",
+    "summary": [
+      {
+        "title": "Handling Race Conditions in State Updates Using Concurrency",
+        "subtitles": [
+          "Race conditions occur when multiple asynchronous operations try to update the state concurrently, leading to inconsistent or unintended results.",
+          "Next.js App Router can mitigate race conditions using techniques like optimistic updates, abort controllers, and state synchronization with React state management libraries.",
+          "Using tools like React Query, Zustand, or Redux Toolkit with middleware can help manage concurrent state updates safely."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Conclusion",
+        "subtitles": [
+          "Handling race conditions effectively ensures a smooth user experience and prevents inconsistent state updates in Next.js applications.",
+          "Using strategies like optimistic updates, abort controllers, and controlled state synchronization minimizes the risk of concurrency issues.",
+          "Choosing the right state management approach, whether React Query, Redux, or Zustand, depends on the complexity of the application's data flow."
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 27,
     "challenge": "Integrate Apollo Client for managing state in GraphQL apps.",
-    "param": "day27",
+    "param": "challenge27",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -490,34 +730,92 @@
   {
     "day": 28,
     "challenge": "Use the useReducer hook for complex local state in components.",
-    "param": "day28",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "param": "challenge28",
+    "date": "01-29-2025",
+    "summary": [
+      {
+        "title": "Using useReducer for Complex Local State in Components",
+        "subtitles": [
+          "The `useReducer` hook is useful for managing complex state logic within a component, particularly when state transitions depend on previous state values.",
+          "It works as an alternative to `useState`, providing a more structured way to handle multiple state updates via a reducer function.",
+          "The reducer function takes the current state and an action, then returns the new state based on the action type.",
+          "Useful for managing state in deeply nested components or when multiple state variables need to be updated based on user interactions.",
+          "Helps in keeping state logic centralized, making components more predictable and easier to debug."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Conclusion on Using useReducer for Complex State Management",
+        "subtitles": [
+          "The `useReducer` hook enhances maintainability by organizing state logic in a single function.",
+          "It provides better control over state updates in complex scenarios like forms, UI state, and asynchronous actions.",
+          "Reduces unnecessary re-renders compared to multiple `useState` calls, improving performance.",
+          "Ideal for managing state in applications that require multiple, interconnected state changes.",
+          "Using `useReducer` with `useContext` enables global state management without external libraries like Redux or Zustand."
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 29,
     "challenge": "Combine Server Actions with client-side state updates.",
-    "param": "day29",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "param": "challenge29",
+    "date": "01-30-2025",
+    "summary": [
+      {
+        "title": "Combining Server Actions with Client-Side State Updates in Next.js App Router",
+        "subtitles": [
+          "Server Actions enable server-side execution for handling mutations efficiently.",
+          "Client components can invoke Server Actions and update local state based on the response.",
+          "This approach improves performance, reduces client-side state management complexity, and ensures data consistency."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Conclusion",
+        "subtitles": [
+          "Integrating Server Actions with client-side state updates enhances the efficiency and maintainability of applications.",
+          "It minimizes unnecessary API requests and reduces the amount of JavaScript sent to the client, improving performance.",
+          "This approach simplifies application architecture while ensuring a responsive and seamless user experience."
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 30,
     "challenge": "Implement optimistic updates in state management.",
-    "param": "day30",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "param": "challenge30",
+    "date": "01-31-2025",
+    "summary": [
+      {
+        "title": "Implement Optimistic Updates in State Management in Next.js App Router",
+        "subtitles": [
+          "Optimistic updates provide instant UI feedback by updating the state before the server confirms changes.",
+          "Next.js App Router enables optimistic updates using React state management and Server Actions.",
+          "This approach enhances user experience, reduces latency, and ensures smooth state transitions."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Implement Optimistic Updates in State Management in Next.js App Router",
+        "subtitles": [
+          "Optimistic updates improve app responsiveness by reducing perceived delays in user interactions.",
+          "Using Server Actions with client-side state updates ensures data consistency while minimizing re-renders.",
+          "This technique leads to better performance, smoother UI, and a more interactive application."
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 31,
     "challenge": "Integrate Firebase Authentication with the App Router.",
-    "param": "day31",
+    "param": "challenge31",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -526,16 +824,39 @@
   {
     "day": 32,
     "challenge": "Use Prisma for database ORM with the App Router.",
-    "param": "day32",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "param": "challenge32",
+    "date": "02-02-2025",
+    "summary": [
+      {
+        "title": "Using Prisma for Database ORM with the App Router in Next.js (MongoDB)",
+        "subtitles": [
+          "Prisma is an Object-Relational Mapping (ORM) tool that simplifies database interactions.",
+          "It provides type safety, migrations, and a powerful query engine for MongoDB.",
+          "In the App Router of Next.js, Prisma can be used within Server Components or API Routes.",
+          "Prisma Client is generated using the `npx prisma generate` command after defining the schema.",
+          "Prisma supports data validation, relationships, and efficient querying with MongoDB.",
+          "Environment variables are required to configure the MongoDB connection in `.env` file."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Conclusion",
+        "subtitles": [
+          "Prisma with MongoDB enhances database management in Next.js App Router.",
+          "It simplifies schema definitions and CRUD operations with a type-safe API.",
+          "Prisma works best in server-side logic and should not be used in Client Components.",
+          "Using Prisma in API Routes or Server Actions ensures efficient and secure data handling.",
+          "Prisma's tooling, like migrations and introspection, makes database workflows seamless."
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 33,
     "challenge": "Create a payment flow using Stripe with server components.",
-    "param": "day33",
+    "param": "challenge33",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -544,7 +865,7 @@
   {
     "day": 34,
     "challenge": "Add a GraphQL API with Apollo Server in App Router.",
-    "param": "day34",
+    "param": "challenge34",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -553,7 +874,7 @@
   {
     "day": 35,
     "challenge": "Use Cloudinary for optimized image uploads and transformations.",
-    "param": "day35",
+    "param": "challenge35",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -562,7 +883,7 @@
   {
     "day": 36,
     "challenge": "Implement notifications using Pusher or Socket.io.",
-    "param": "day36",
+    "param": "challenge36",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -571,7 +892,7 @@
   {
     "day": 37,
     "challenge": "Set up Google Maps integration for dynamic location rendering.",
-    "param": "day37",
+    "param": "challenge37",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -580,7 +901,7 @@
   {
     "day": 38,
     "challenge": "Build a comment system with nested replies.",
-    "param": "day38",
+    "param": "challenge38",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -589,7 +910,7 @@
   {
     "day": 39,
     "challenge": "Integrate CMS platforms like Contentful or Sanity.",
-    "param": "day39",
+    "param": "challenge39",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -598,7 +919,7 @@
   {
     "day": 40,
     "challenge": "Create a subscription-based app with payment gateways.",
-    "param": "day40",
+    "param": "challenge40",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -607,70 +928,205 @@
   {
     "day": 41,
     "challenge": "Learn about RSC (React Server Components) optimizations in App Router.",
-    "param": "day41",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "param": "challenge41",
+    "date": "02-04-2025",
+    "summary": [
+      {
+        "title": "RSC (React Server Components) Optimizations in App Router",
+        "subtitles": [
+          "React Server Components (RSC) enable server-side rendering with reduced client-side JavaScript bundle size.",
+          "Optimizations like streaming, selective hydration, and caching improve performance and user experience.",
+          "Next.js App Router leverages RSC to enhance scalability, reduce network requests, and improve initial page load speed."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "RSC (React Server Components) Optimizations in App Router",
+        "subtitles": [
+          "Using React Server Components in Next.js minimizes client-side JavaScript and improves performance.",
+          "Optimized data fetching and caching strategies ensure efficient rendering and reduced re-renders.",
+          "Adopting RSC in the App Router leads to better scalability, faster page loads, and a seamless user experience."
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 42,
     "challenge": "Use next/image for advanced image optimization.",
-    "param": "day42",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "param": "challenge42",
+    "date": "02-06-2025",
+    "summary": [
+      {
+        "title": "Use next/image for Advanced Image Optimization in Next.js",
+        "subtitles": [
+          "Use next/image instead of <img> for automatic image optimization, lazy loading, and better performance.",
+          "Enable the priority prop for critical images that need to load faster (e.g., above-the-fold content).",
+          "Use the sizes prop to serve different image resolutions based on screen width for responsive optimization.",
+          "Utilize the placeholder='blur' prop to show a blurred preview while the image loads for a smoother user experience.",
+          "Optimize external images from Cloudinary, AWS S3, or other CDNs using a custom image loader.",
+          "Leverage the fill layout mode to make images automatically adjust within their parent containers.",
+          "Use Next.js' automatic format conversion to serve modern formats like WebP and AVIF for reduced file sizes.",
+          "Avoid large image props by keeping width and height appropriate to prevent layout shifts.",
+          "Preload important images using the preload directive in the next.config.js file for better LCP (Largest Contentful Paint).",
+          "Reduce image payload by using vector formats (SVGs) for simple graphics instead of PNGs or JPEGs.",
+          "Cache images efficiently by using Next.js' built-in caching strategies and CDN support.",
+          "Use Next.js static image imports (import image from '@/public/image.jpg') for automatic optimization without extra processing."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Benefits of Using next/image for Image Optimization in Next.js",
+        "subtitles": [
+          "Next.js' `Image` component significantly enhances image loading efficiency with built-in optimizations.",
+          "Optimized images lead to better user experience, reduced load times, and improved SEO rankings.",
+          "Implementing `Image` is a best practice for building high-performance, scalable web applications in Next.js."
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 43,
     "challenge": "Implement lazy loading for heavy components.",
-    "param": "day43",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "param": "challenge43",
+    "date": "02-06-2025",
+    "summary": [
+      {
+        "title": "Implementing Lazy Loading for Heavy Components in Next.js App Router",
+        "subtitles": [
+          "React.lazy and Suspense allow for the lazy loading of heavy components to optimize initial load times.",
+          "Dynamic imports in Next.js allow components to be loaded only when needed, enhancing performance and reducing initial JavaScript bundle size.",
+          "Code splitting in Next.js further optimizes lazy loading, ensuring that only necessary components are loaded for each route."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Conclusion on Lazy Loading for Heavy Components in Next.js App Router",
+        "subtitles": [
+          "Lazy loading improves the user experience by reducing initial loading times and saving bandwidth.",
+          "Next.js features like dynamic imports and code splitting complement React's lazy loading, making it a seamless solution for optimizing heavy components.",
+          "Overall, lazy loading enhances the performance of web applications, particularly those with large or rarely used components."
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 44,
     "challenge": "Analyze app performance using Lighthouse and Web Vitals.",
-    "param": "day44",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "param": "challenge44",
+    "date": "02-06-2025",
+    "summary": [
+      {
+        "title": "Analyzing App Performance Using Lighthouse and Web Vitals",
+        "subtitles": [
+          "Lighthouse is an automated tool that audits web pages for performance, accessibility, SEO, and best practices.",
+          "Web Vitals focus on user-centric performance metrics like LCP, FID, and CLS to measure real-world user experience.",
+          "Using tools like Chrome DevTools, PageSpeed Insights, and Lighthouse CLI helps optimize app performance effectively."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Conclusion on Analyzing App Performance Using Lighthouse and Web Vitals",
+        "subtitles": [
+          "Regularly auditing performance with Lighthouse ensures web apps remain fast, accessible, and SEO-friendly.",
+          "Monitoring Web Vitals helps improve user experience by identifying key interaction and loading bottlenecks.",
+          "Optimizing images, reducing JavaScript execution time, and leveraging server-side rendering can significantly boost performance scores."
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 45,
     "challenge": "Optimize font loading with next/font.",
-    "param": "day45",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "param": "challenge45",
+    "date": "02-06-2025",
+    "summary": [
+      {
+        "title": "Optimizing Font Loading with next/font in Next.js",
+        "subtitles": [
+          "The next/font module in Next.js enables efficient font loading with built-in performance optimizations.",
+          "It supports both Google Fonts and local fonts while reducing render-blocking issues.",
+          "Using next/font improves page speed by enabling automatic font subsetting and preloading."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Conclusion on Optimizing Font Loading with next/font",
+        "subtitles": [
+          "Using next/font ensures faster page loads by optimizing how fonts are loaded and rendered.",
+          "It eliminates the need for external CSS font imports, reducing additional network requests.",
+          "Implementing next/font in a Next.js project improves performance, user experience, and SEO rankings."
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 46,
     "challenge": "Add dynamic imports to reduce initial bundle size.",
-    "param": "day46",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "param": "challenge46",
+    "date": "02-07-2025",
+    "summary": [
+      {
+        "title": "Optimizing Bundle Size with Dynamic Imports and Code Splitting in Next.js",
+        "subtitles": [
+          "Dynamic imports in Next.js enable code splitting, ensuring that only necessary JavaScript is loaded initially.",
+          "By reducing the initial bundle size, dynamic imports help improve page load speed and overall performance.",
+          "With Next.js's dynamic() function, components are only loaded when they are actually needed, enhancing efficiency and user experience."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Conclusion on Using Dynamic Imports for Code Splitting and Performance Optimization",
+        "subtitles": [
+          "Dynamic imports effectively reduce the initial bundle size by splitting code and loading components on demand.",
+          "This technique improves Core Web Vitals, especially Largest Contentful Paint (LCP) and First Input Delay (FID), by prioritizing essential content.",
+          "By ensuring that components are only imported when used, Next.js applications achieve a balance between performance and functionality, leading to a seamless user experience."
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 47,
     "challenge": "Implement request deduplication in server components.",
-    "param": "day47",
-    "date": "",
-    "summary": "",
-    "conclusion": "",
-    "isDone": false
+    "param": "challenge47",
+    "date": "02-07-2025",
+    "summary": [
+      {
+        "title": "Implementing Request Deduplication in Next.js Server Components",
+        "subtitles": [
+          "Request deduplication prevents multiple identical requests from being executed, optimizing server performance and reducing redundant data fetching.",
+          "In Next.js, deduplication can be achieved by leveraging caching mechanisms, memoization, or shared request handling within server components.",
+          "This approach improves efficiency, reduces load on APIs and databases, and enhances the scalability of Next.js applications."
+        ]
+      }
+    ],
+    "conclusion": [
+      {
+        "title": "Conclusion on Request Deduplication in Server Components",
+        "subtitles": [
+          "Implementing request deduplication minimizes redundant API calls, leading to faster response times and improved resource utilization.",
+          "By efficiently handling repeated requests, Next.js applications can enhance performance and provide a more seamless user experience.",
+          "Using caching, memoization, and shared execution strategies ensures scalable and optimized server-side rendering in modern web applications."
+        ]
+      }
+    ],
+    "isDone": true
   },
   {
     "day": 48,
     "challenge": "Optimize SSR caching with Cache-Control headers.",
-    "param": "day48",
+    "param": "challenge48",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -679,7 +1135,7 @@
   {
     "day": 49,
     "challenge": "Debug and reduce hydration mismatches.",
-    "param": "day49",
+    "param": "challenge49",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -688,7 +1144,7 @@
   {
     "day": 50,
     "challenge": "Add CDN for serving static assets efficiently.",
-    "param": "day50",
+    "param": "challenge50",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -697,7 +1153,7 @@
   {
     "day": 51,
     "challenge": "Learn about security headers in Next.js (next.config.js).",
-    "param": "day51",
+    "param": "challenge51",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -706,7 +1162,7 @@
   {
     "day": 52,
     "challenge": "Add JWT authentication with the App Router.",
-    "param": "day52",
+    "param": "challenge52",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -715,7 +1171,7 @@
   {
     "day": 53,
     "challenge": "Secure API endpoints using middleware in the App Router.",
-    "param": "day53",
+    "param": "challenge53",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -724,7 +1180,7 @@
   {
     "day": 54,
     "challenge": "Implement role-based access control in your app.",
-    "param": "day54",
+    "param": "challenge54",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -733,7 +1189,7 @@
   {
     "day": 55,
     "challenge": "Add CSRF protection for forms.",
-    "param": "day55",
+    "param": "challenge55",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -742,7 +1198,7 @@
   {
     "day": 56,
     "challenge": "Secure sensitive routes with HTTPS and Strict Transport Security (HSTS).",
-    "param": "day56",
+    "param": "challenge56",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -751,7 +1207,7 @@
   {
     "day": 57,
     "challenge": "Handle user sessions securely with HttpOnly cookies.",
-    "param": "day57",
+    "param": "challenge57",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -760,7 +1216,7 @@
   {
     "day": 58,
     "challenge": "Prevent XSS attacks in dynamic components.",
-    "param": "day58",
+    "param": "challenge58",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -769,7 +1225,7 @@
   {
     "day": 59,
     "challenge": "Add server-side validation for incoming requests.",
-    "param": "day59",
+    "param": "challenge59",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -778,7 +1234,7 @@
   {
     "day": 60,
     "challenge": "Use rate-limiting middleware to prevent abuse.",
-    "param": "day60",
+    "param": "challenge60",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -787,7 +1243,7 @@
   {
     "day": 61,
     "challenge": "Write unit tests for server components with Jest.",
-    "param": "day61",
+    "param": "challenge61",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -796,7 +1252,7 @@
   {
     "day": 62,
     "challenge": "Test API routes in the App Router.",
-    "param": "day62",
+    "param": "challenge62",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -805,7 +1261,7 @@
   {
     "day": 63,
     "challenge": "Use React Testing Library for component testing.",
-    "param": "day63",
+    "param": "challenge63",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -814,7 +1270,7 @@
   {
     "day": 64,
     "challenge": "Mock Server Actions in your tests.",
-    "param": "day64",
+    "param": "challenge64",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -823,7 +1279,7 @@
   {
     "day": 65,
     "challenge": "Perform E2E testing with Playwright or Cypress.",
-    "param": "day65",
+    "param": "challenge65",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -832,7 +1288,7 @@
   {
     "day": 66,
     "challenge": "Debug server-side components using node inspect.",
-    "param": "day66",
+    "param": "challenge66",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -841,7 +1297,7 @@
   {
     "day": 67,
     "challenge": "Add performance monitoring with tools like Sentry.",
-    "param": "day67",
+    "param": "challenge67",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -850,7 +1306,7 @@
   {
     "day": 68,
     "challenge": "Set up CI/CD pipelines for automated testing.",
-    "param": "day68",
+    "param": "challenge68",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -859,7 +1315,7 @@
   {
     "day": 69,
     "challenge": "Test client-side hydration for dynamic content.",
-    "param": "day69",
+    "param": "challenge69",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -868,7 +1324,7 @@
   {
     "day": 70,
     "challenge": "Use storybook for UI component testing.",
-    "param": "day70",
+    "param": "challenge70",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -877,7 +1333,7 @@
   {
     "day": 71,
     "challenge": "Build a SaaS dashboard with nested layouts.",
-    "param": "day71",
+    "param": "challenge71",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -886,7 +1342,7 @@
   {
     "day": 72,
     "challenge": "Create a real-time chat application.",
-    "param": "day72",
+    "param": "challenge72",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -895,7 +1351,7 @@
   {
     "day": 73,
     "challenge": "Build a multi-step form with client-server interactions.",
-    "param": "day73",
+    "param": "challenge73",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -904,7 +1360,7 @@
   {
     "day": 74,
     "challenge": "Develop a portfolio website with CMS integration.",
-    "param": "day74",
+    "param": "challenge74",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -913,7 +1369,7 @@
   {
     "day": 75,
     "challenge": "Build a social media app with infinite scrolling.",
-    "param": "day75",
+    "param": "challenge75",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -922,7 +1378,7 @@
   {
     "day": 76,
     "challenge": "Create an admin dashboard with user roles and permissions.",
-    "param": "day76",
+    "param": "challenge76",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -931,7 +1387,7 @@
   {
     "day": 77,
     "challenge": "Build a booking system with real-time availability.",
-    "param": "day77",
+    "param": "challenge77",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -940,7 +1396,7 @@
   {
     "day": 78,
     "challenge": "Create a blog with Markdown and custom styling.",
-    "param": "day78",
+    "param": "challenge78",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -949,7 +1405,7 @@
   {
     "day": 79,
     "challenge": "Develop a food delivery app with dynamic filtering.",
-    "param": "day79",
+    "param": "challenge79",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -958,7 +1414,7 @@
   {
     "day": 80,
     "challenge": "Build a productivity tool (e.g., a Kanban board).",
-    "param": "day80",
+    "param": "challenge80",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -967,7 +1423,7 @@
   {
     "day": 81,
     "challenge": "Implement multi-language support (i18n).",
-    "param": "day81",
+    "param": "challenge81",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -976,7 +1432,7 @@
   {
     "day": 82,
     "challenge": "Create an offline-first app with Service Workers.",
-    "param": "day82",
+    "param": "challenge82",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -985,7 +1441,7 @@
   {
     "day": 83,
     "challenge": "Add WebSocket-based real-time updates.",
-    "param": "day83",
+    "param": "challenge83",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -994,7 +1450,7 @@
   {
     "day": 84,
     "challenge": "Build reusable custom hooks for common use cases.",
-    "param": "day84",
+    "param": "challenge84",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -1003,7 +1459,7 @@
   {
     "day": 85,
     "challenge": "Handle large datasets with virtualization.",
-    "param": "day85",
+    "param": "challenge85",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -1012,7 +1468,7 @@
   {
     "day": 86,
     "challenge": "Integrate AI-powered features (e.g., OpenAI API).",
-    "param": "day86",
+    "param": "challenge86",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -1021,7 +1477,7 @@
   {
     "day": 87,
     "challenge": "Use a monorepo setup with TurboRepo.",
-    "param": "day87",
+    "param": "challenge87",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -1030,7 +1486,7 @@
   {
     "day": 88,
     "challenge": "Optimize for mobile-first responsiveness.",
-    "param": "day88",
+    "param": "challenge88",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -1039,7 +1495,7 @@
   {
     "day": 89,
     "challenge": "Add drag-and-drop functionality using react-beautiful-dnd.",
-    "param": "day89",
+    "param": "challenge89",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -1048,7 +1504,7 @@
   {
     "day": 90,
     "challenge": "Build a PWA (Progressive Web App) with Next.js.",
-    "param": "day90",
+    "param": "challenge90",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -1057,7 +1513,7 @@
   {
     "day": 91,
     "challenge": "Deploy on Vercel and explore platform features.",
-    "param": "day91",
+    "param": "challenge91",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -1066,7 +1522,7 @@
   {
     "day": 92,
     "challenge": "Set up automatic deployments with GitHub Actions.",
-    "param": "day92",
+    "param": "challenge92",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -1075,7 +1531,7 @@
   {
     "day": 93,
     "challenge": "Learn advanced Vercel configurations (vercel.json).",
-    "param": "day93",
+    "param": "challenge93",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -1084,7 +1540,7 @@
   {
     "day": 94,
     "challenge": "Deploy on AWS Amplify or other cloud platforms.",
-    "param": "day94",
+    "param": "challenge94",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -1093,7 +1549,7 @@
   {
     "day": 95,
     "challenge": "Implement multi-region deployments.",
-    "param": "day95",
+    "param": "challenge95",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -1102,7 +1558,7 @@
   {
     "day": 96,
     "challenge": "Use Docker to containerize your Next.js app.",
-    "param": "day96",
+    "param": "challenge96",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -1111,7 +1567,7 @@
   {
     "day": 97,
     "challenge": "Optimize for serverless architecture with App Router.",
-    "param": "day97",
+    "param": "challenge97",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -1120,7 +1576,7 @@
   {
     "day": 98,
     "challenge": "Monitor app health with tools like Datadog.",
-    "param": "day98",
+    "param": "challenge98",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -1129,7 +1585,7 @@
   {
     "day": 99,
     "challenge": "Scale your app using horizontal scaling techniques.",
-    "param": "day99",
+    "param": "challenge99",
     "date": "",
     "summary": "",
     "conclusion": "",
@@ -1138,7 +1594,7 @@
   {
     "day": 100,
     "challenge": "Refactor and review all projects for production readiness.",
-    "param": "day100",
+    "param": "challenge100",
     "date": "",
     "summary": "",
     "conclusion": "",

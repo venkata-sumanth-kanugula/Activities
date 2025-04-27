@@ -1,24 +1,35 @@
 "use client";
 import { GetChallengeDataByParam, Topics } from "@/utils/challenges";
 import { usePathname } from "next/navigation";
-import { FC, useState } from "react";
+import { FC, useMemo } from "react";
 import SubHeading from "./subHeading";
 
 const TopicViewer: FC<{ topic: string[] }> = ({ topic }) => {
   const pathname = usePathname();
-  const [challengeData, setChallengeData] = useState<any>(
-    GetChallengeDataByParam(pathname.split("/")[2])
-  );
+
+  const challengeData = useMemo(() => {
+    try {
+      return GetChallengeDataByParam(pathname.split("/")[2]);
+    } catch (err: any) {
+      return {
+        day: 0, challenge: "", param: "",
+        date: "", isDone: false,
+        summary: [{ title: "", subtitles: [] }],
+        conclusion: [{ title: "", subtitles: [] }],
+        searchParams: undefined,
+      };
+    }
+  }, [pathname])
 
   return (
     <div>
       {topic.includes(Topics.HEADING) && (
         <div className="mb-8">
           <p className="text-right pb-1 font-medium text-slate-400">
-            {new Date(challengeData?.date).toDateString()}
+            {new Date(challengeData?.date as any).toDateString()}
           </p>
           <h1 className="font-bold text-3xl text-center ">
-            {`Day${challengeData?.day} - ${challengeData?.challenge}`}
+            {`Challenge${challengeData?.day} - ${challengeData?.challenge}`}
           </h1>
         </div>
       )}
@@ -35,9 +46,8 @@ const TopicViewer: FC<{ topic: string[] }> = ({ topic }) => {
                 (task: any, taskid: number, arr: any) => (
                   <li
                     key={taskid}
-                    className={`${
-                      taskid + 1 !== arr.length ? "mb-2" : "mb-0"
-                    } `}
+                    className={`${taskid + 1 !== arr.length ? "mb-2" : "mb-0"
+                      } `}
                   >
                     <h3 className="font-medium text-xl">{`${task?.title}`}</h3>
                     <ul className="py-1 list-disc pl-10">
@@ -72,9 +82,8 @@ const TopicViewer: FC<{ topic: string[] }> = ({ topic }) => {
                 (task: any, taskid: number, arr: any) => (
                   <li
                     key={taskid}
-                    className={`${
-                      taskid + 1 !== arr.length ? "mb-2" : "mb-0"
-                    } `}
+                    className={`${taskid + 1 !== arr.length ? "mb-2" : "mb-0"
+                      } `}
                   >
                     <h3 className="font-medium text-xl">{`${task?.title}`}</h3>
                     <ul className="py-1 list-disc pl-10">
